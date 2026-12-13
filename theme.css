@@ -43,13 +43,8 @@ a { color: inherit; }
 .nav { position: relative; z-index: 5; }
 .nav .wrap { display: flex; align-items: center; gap: 24px; height: 76px; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 20px; direction: ltr; }
-.logo-mark {
-  width: 34px; height: 34px; border-radius: 10px;
-  background: var(--accent);
-  display: grid; place-items: center;
-  font-size: 17px;
-  box-shadow: 0 6px 18px rgba(140, 108, 242, .45);
-}
+.logo-mark { display: block; flex: none; line-height: 0; }
+.logo-mark img { display: block; width: auto; height: 48px; }
 .logo b { color: var(--gold); }
 .nav-links { display: flex; gap: 26px; margin-inline-start: auto; list-style: none; padding: 0; margin-block: 0; }
 .nav-links a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 15px; }
