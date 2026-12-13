@@ -242,6 +242,11 @@
       '<path d="M50.5 46.5 l6 6" stroke="#2b2350" stroke-width="4" stroke-linecap="round"/>',
 
     /* --- Fonction publique / examen d'aptitude professionnelle topics --- */
+    "النظام الأساسي لموظفي الجماعات":
+      '<rect x="8" y="26" width="34" height="28" rx="2" fill="#7c5cff"/><path d="M6 27 L25 14 L44 27z" fill="#4b32c3"/>' +
+      '<g fill="#e9e5ff"><rect x="13" y="32" width="5" height="16"/><rect x="22.5" y="32" width="5" height="16"/><rect x="32" y="32" width="5" height="16"/></g>' +
+      '<rect x="36" y="30" width="22" height="26" rx="3" fill="#ffffff" stroke="#2b2350" stroke-width="2.5"/>' +
+      '<circle cx="47" cy="38" r="4" fill="#f2d4b6"/><path d="M40 50 q7-8 14 0z" fill="#ffd24d"/>',
     "صفة الموظف وحقوقه وواجباته":
       '<rect x="10" y="14" width="44" height="36" rx="5" fill="#7c5cff"/><rect x="10" y="14" width="44" height="9" rx="4" fill="#4b32c3"/>' +
       '<rect x="27" y="9" width="10" height="9" rx="2" fill="#2b2350"/>' +
