@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المجال | ecommaroc101</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="skin.css">
+</head>
+<body data-page="domain">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">📘</span><span>ecommaroc<b>101</b></span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="index.html#library">المجالات</a></li>
+        <li><a href="specialties.html">التخصصات</a></li>
+        <li><a href="quiz.html">بنك الأسئلة</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn small" href="index.html#library">كل المجالات</a></div>
+    </div>
+  </nav>
+  <p class="disclaimer" role="note">⚖️ قرار فتح كل مباراة هو الكلمة الأخيرة: قراه مزيان قبل ما تدوز، حيت الشروط والمعاملات تقدر تختلف من مباراة لأخرى.</p>
+
+  <main class="wrap">
+    <p class="crumbs"><a href="index.html">الرئيسية</a> / <span data-crumb></span></p>
+
+    <section class="d-hero" data-hero>
+      <span class="emoji" data-emoji aria-hidden="true"></span>
+      <div>
+        <h1 data-name></h1>
+        <p data-desc></p>
+        <div class="d-stats" data-dstats></div>
+        <div class="d-actions">
+          <a class="btn primary" data-learn href="#">ابدا التعلّم</a>
+          <a class="btn" data-test href="#">دوز امتحان ⏱️</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head">
+        <h2 class="sec-title">شنو كاين <span class="hl">فهاد المجال</span></h2>
+        <div class="pills" role="tablist">
+          <button class="pill" role="tab" data-tab="qcm" aria-selected="true">QCM للتعلّم</button>
+          <button class="pill" role="tab" data-tab="tests" aria-selected="false">امتحانات</button>
+          <button class="pill" role="tab" data-tab="docs" aria-selected="false">وثائق</button>
+        </div>
+      </div>
+      <div class="grid" data-grid><p class="empty">كنحمّلو…</p></div>
+
+      <div class="sheet" data-sheet hidden>
+        <h3>📑 ورقة المراجعة</h3>
+        <p><span data-sheet-count></span> معلومة من الأجوبة ديال هاد المجال، كل وحدة بالمصدر ديالها.</p>
+        <ul class="facts" data-facts></ul>
+      </div>
+    </section>
+
+    <section class="other">
+      <h3>مجالات أخرى</h3>
+      <div class="other-list" data-other></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <p>الأسئلة مكتوبة من النصوص الرسمية المنشورة فـ bdj.mmsp.gov.ma (والمعلوميات من المراجع التقنية الرسمية: RFC، معايير، توثيق)، وكل جواب فيه المصدر ديالو.</p>
+        <p>قرار فتح كل مباراة هو المرجع النهائي.</p>
+      </div>
+      <p>© ecommaroc101</p>
+    </div>
+  </footer>
+
+  <script src="it-icons.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أيقونات المهن | ecommaroc101</title>
+  <meta name="description" content="أيقونة لكل منصب فصفحة التخصصات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="skin.css">
+</head>
+<body data-page="avatars">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">📘</span><span>ecommaroc<b>101</b></span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="index.html#library">المجالات</a></li>
+        <li><a href="specialties.html">التخصصات</a></li>
+        <li><a href="quiz.html">بنك الأسئلة</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn small" href="specialties.html">التخصصات</a></div>
+    </div>
+  </nav>
+  <p class="disclaimer" role="note">⚖️ قرار فتح كل مباراة هو الكلمة الأخيرة: قراه مزيان قبل ما تدوز، حيت الشروط والمعاملات تقدر تختلف من مباراة لأخرى.</p>
+
+  <main class="wrap">
+    <header class="sp-hero">
+      <h1>أيقونات <span class="hl">المهن</span></h1>
+      <p class="lead">أيقونة لكل منصب فصفحة التخصصات. رسومات مبسطة، ماشي اللباس الرسمي بالضبط.</p>
+    </header>
+    <section class="av-sheet" data-sheet></section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><p>قرار فتح كل مباراة هو المرجع النهائي.</p></div>
+      <p>© ecommaroc101</p>
+    </div>
+  </footer>
+
+  <script src="avatars.js"></script>
+  <script>
+    var sheet = document.querySelector("[data-sheet]");
+    AVATARS.forEach(function (a) {
+      var f = document.createElement("figure");
+      f.className = "av-item";
+      f.innerHTML = avatarSVG(a.key) + "<figcaption>" + a.label + "</figcaption>";
+      sheet.appendChild(f);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,621 @@
+{
+  "bank": "knowledge/concours-maroc.md, section 11 (QCM bank)",
+  "updated": "2026-12-11",
+  "sources": {
+    "D621": "المرسوم 2-11-621 بتاريخ 25 نونبر 2011 (شروط وكيفيات تنظيم مباريات التوظيف)",
+    "A2699": "قرار وزير الداخلية 13-2699 بتاريخ 16 شتنبر 2013 (مباريات التوظيف في الجماعات)",
+    "D349": "المرسوم 2-02-349 بتاريخ 7 غشت 2002 (السن الأقصى للتوظيف)",
+    "DH060": "الظهير 1-58-060 بتاريخ 25 يونيو 1958 (زجر الغش في الامتحانات والمباريات العمومية)",
+    "S008": "الظهير 1-58-008 بتاريخ 24 فبراير 1958 (النظام الأساسي العام للوظيفة العمومية، آخر تعديل 2024)",
+    "D377": "المرسوم 2-06-377 بتاريخ 29 أكتوبر 2010 (النظام الأساسي الخاص بهيئة المتصرفين المشتركة بين الوزارات)",
+    "D454": "المرسوم 2-10-454 بتاريخ 29 أكتوبر 2010 (هيئة المحررين المشتركة بين الوزارات)",
+    "D72": "المرسوم 2-05-72 بتاريخ 2 دجنبر 2005 (هيئة التقنيين المشتركة بين الوزارات)",
+    "D452": "المرسوم 2-10-452 بتاريخ 29 أكتوبر 2010 (هيئة المساعدين التقنيين المشتركة بين الوزارات)",
+    "D453": "المرسوم 2-10-453 بتاريخ 29 أكتوبر 2010 (هيئة المساعدين الإداريين المشتركة بين الوزارات)",
+    "D140": "المرسوم 2-24-140 بتاريخ 23 فبراير 2024 (النظام الأساسي الخاص بموظفي وزارة التربية الوطنية)"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "الإعلان والترشيح",
+      "question": "كم يومًا على الأقل يجب أن يُنشر الإعلان عن المباراة قبل آخر أجل لإيداع الترشيحات؟",
+      "options": {
+        "a": "7 أيام",
+        "b": "15 يومًا",
+        "c": "30 يومًا"
+      },
+      "answer": "b",
+      "explanation": "يُنشر قرار فتح المباراة 15 يومًا على الأقل قبل آخر أجل، في جريدتين وطنيتين وعلى service-public.ma وموقع الإدارة.",
+      "source": "D621 art.4",
+      "original_en": "How long before the application deadline must the concours be announced? · a) 7 days b) 15 days c) 30 days · ✅ b"
+    },
+    {
+      "id": 2,
+      "topic": "الإعلان والترشيح",
+      "question": "ما هما الوثيقتان اللتان يشترطهما المرسوم في طلب الترشيح؟",
+      "options": {
+        "a": "سيرة ذاتية + صورة",
+        "b": "نسخة مصادق عليها من البطاقة الوطنية + نسخة مصادق عليها من الشهادة المطلوبة",
+        "c": "عقد الازدياد + البطاقة الوطنية"
+      },
+      "answer": "b",
+      "explanation": "يُرفق الطلب بنسخة مصادق عليها من البطاقة الوطنية للتعريف ونسخة مصادق عليها من الشهادة المطلوبة.",
+      "source": "D621 art.8",
+      "original_en": "Which two documents does the decree require with the application? · a) CV + photo b) certified CIN + certified diploma c) birth certificate + CIN · ✅ b"
+    },
+    {
+      "id": 3,
+      "topic": "الإعلان والترشيح",
+      "question": "طلب الترشيح الذي يصل بعد انتهاء الأجل…",
+      "options": {
+        "a": "يُقبل مقابل رسوم",
+        "b": "يُقبل إذا كان المنصب ما زال شاغرًا",
+        "c": "لا يُقبل أبدًا"
+      },
+      "answer": "c",
+      "explanation": "كل طلب يصل خارج الأجل المحدد لا يُقبل، دون استثناء.",
+      "source": "D621 art.8",
+      "original_en": "A late application is… · a) accepted with a fee b) accepted if the post is still open c) never accepted · ✅ c"
+    },
+    {
+      "id": 4,
+      "topic": "اللجنة والمراقبة",
+      "question": "ما هو الحد الأدنى لعدد أعضاء لجنة المباراة؟",
+      "options": {
+        "a": "عضوان",
+        "b": "3 أعضاء",
+        "c": "5 أعضاء"
+      },
+      "answer": "b",
+      "explanation": "تتكون لجنة المباراة من 3 أعضاء على الأقل، بمن فيهم الرئيس.",
+      "source": "D621 art.10",
+      "original_en": "Minimum number of jury members? · a) 2 b) 3 c) 5 · ✅ b"
+    },
+    {
+      "id": 5,
+      "topic": "اللجنة والمراقبة",
+      "question": "الموظفون أعضاء لجنة المباراة يجب أن يكونوا…",
+      "options": {
+        "a": "من أي درجة",
+        "b": "من نفس الدرجة المتبارى عليها",
+        "c": "من درجة أعلى من الدرجة المتبارى عليها"
+      },
+      "answer": "c",
+      "explanation": "يُختار الأعضاء لكفاءتهم وتجربتهم، ويجب أن يكون الموظفون منهم من درجة أعلى من الدرجة موضوع المباراة.",
+      "source": "D621 art.10",
+      "original_en": "Civil servants on the jury must be… · a) of any grade b) of the same grade c) of a higher grade · ✅ c"
+    },
+    {
+      "id": 6,
+      "topic": "مباريات الجماعات",
+      "question": "في مباريات الجماعات، ما هي النقطة الإقصائية؟",
+      "options": {
+        "a": "أقل من 5/20",
+        "b": "أقل من 8/20",
+        "c": "أقل من 10/20"
+      },
+      "answer": "a",
+      "explanation": "كل اختبار يُنقط من 0 إلى 20، وكل نقطة تقل عن 5/20 تعتبر إقصائية.",
+      "source": "A2699 art.8",
+      "original_en": "In a commune concours, which mark is eliminatory? · a) below 5/20 b) below 8/20 c) below 10/20 · ✅ a"
+    },
+    {
+      "id": 7,
+      "topic": "مباريات الجماعات",
+      "question": "مباريات الجماعات: ما هي النقطة الدنيا في الاختبار الكتابي للمرور إلى الاختبار الشفوي؟",
+      "options": {
+        "a": "10/20",
+        "b": "12/20",
+        "c": "14/20"
+      },
+      "answer": "b",
+      "explanation": "لا يُستدعى إلى الاختبار الشفوي إلا من حصل على 12/20 على الأقل في الاختبار الكتابي.",
+      "source": "A2699 art.9",
+      "original_en": "Commune concours: minimum written mark to reach the oral? · a) 10/20 b) 12/20 c) 14/20 · ✅ b"
+    },
+    {
+      "id": 8,
+      "topic": "مباريات الجماعات",
+      "question": "مباريات الجماعات: ما هو المعدل العام الأدنى ليُرتَّب المترشح ضمن الناجحين؟",
+      "options": {
+        "a": "10/20",
+        "b": "12/20",
+        "c": "8/20"
+      },
+      "answer": "a",
+      "explanation": "يُرتَّب الناجحون حسب الاستحقاق من بين الحاصلين على معدل عام لا يقل عن 10/20 ودون أي نقطة إقصائية.",
+      "source": "A2699 art.10",
+      "original_en": "Commune concours: minimum general average to be ranked? · a) 10/20 b) 12/20 c) 8/20 · ✅ a"
+    },
+    {
+      "id": 9,
+      "topic": "مباريات الجماعات",
+      "question": "مباراة متصرف في الجماعات: ما هو معامل الاختبار الكتابي؟",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "answer": "c",
+      "explanation": "متصرف (الدرجة 2 و3)، مهندس دولة، مهندس معماري، طبيب، بيطري، محرر: الكتابي بمعامل 4 والشفوي بمعامل 2.",
+      "source": "A2699 art.7",
+      "original_en": "Commune administrator concours: written coefficient? · a) 2 b) 3 c) 4 · ✅ c"
+    },
+    {
+      "id": 10,
+      "topic": "مباريات الجماعات",
+      "question": "مباراة تقني في الجماعات: ما هو معامل الاختبار الكتابي؟",
+      "options": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "answer": "b",
+      "explanation": "تقني، ممرض مجاز، مساعد إداري ومساعد تقني: الكتابي بمعامل 3 والشفوي بمعامل 2.",
+      "source": "A2699 art.7",
+      "original_en": "Commune technician concours: written coefficient? · a) 2 b) 3 c) 4 · ✅ b"
+    },
+    {
+      "id": 11,
+      "topic": "مباريات الجماعات",
+      "question": "كم تدوم المقابلة الشفوية في مباريات الجماعات؟",
+      "options": {
+        "a": "من 5 إلى 10 دقائق",
+        "b": "من 15 إلى 30 دقيقة",
+        "c": "من 45 إلى 60 دقيقة"
+      },
+      "answer": "b",
+      "explanation": "الاختبار الشفوي في مواضيع مختلفة لتقييم القدرة على مزاولة مهام الدرجة، ومدته من 15 إلى 30 دقيقة.",
+      "source": "A2699 art.7",
+      "original_en": "Length of the oral in commune concours? · a) 5–10 min b) 15–30 min c) 45–60 min · ✅ b"
+    },
+    {
+      "id": 12,
+      "topic": "مباريات الجماعات",
+      "question": "كم يدوم الاختبار الكتابي في مباريات الجماعات؟",
+      "options": {
+        "a": "ساعتان",
+        "b": "3 ساعات",
+        "c": "4 ساعات"
+      },
+      "answer": "b",
+      "explanation": "الاختبار الكتابي يهم التخصص المطلوب أو مهام المنصب، ومدته 3 ساعات.",
+      "source": "A2699 art.7",
+      "original_en": "Length of the written in commune concours? · a) 2 h b) 3 h c) 4 h · ✅ b"
+    },
+    {
+      "id": 13,
+      "topic": "النتائج والتعيين",
+      "question": "ما هي مدة صلاحية لائحة الانتظار؟",
+      "options": {
+        "a": "3 أشهر",
+        "b": "6 أشهر",
+        "c": "سنة واحدة"
+      },
+      "answer": "b",
+      "explanation": "تبقى لائحة الانتظار صالحة 6 أشهر ابتداءً من الإعلان عن النتائج النهائية.",
+      "source": "D621 art.17",
+      "original_en": "How long is the waiting list valid? · a) 3 months b) 6 months c) 1 year · ✅ b"
+    },
+    {
+      "id": 14,
+      "topic": "النتائج والتعيين",
+      "question": "ما الذي يُنهي صلاحية لائحة الانتظار قبل أوانها؟",
+      "options": {
+        "a": "فتح مباراة جديدة لنفس الدرجة",
+        "b": "حلول السنة الجديدة",
+        "c": "قرار من لجنة المباراة"
+      },
+      "answer": "a",
+      "explanation": "تنتهي صلاحية لائحة الانتظار بمجرد فتح الإدارة لمباراة جديدة لنفس الدرجة.",
+      "source": "D621 art.17",
+      "original_en": "What ends the waiting list early? · a) a new concours opened for the same grade b) the new year c) the jury's decision · ✅ a"
+    },
+    {
+      "id": 15,
+      "topic": "النتائج والتعيين",
+      "question": "داخل كم يومًا يتم تعيين الناجحين في المباراة؟",
+      "options": {
+        "a": "30 يومًا",
+        "b": "60 يومًا",
+        "c": "90 يومًا"
+      },
+      "answer": "b",
+      "explanation": "يُعيَّن الناجحون داخل 60 يومًا من النتائج النهائية، ومن لم يلتحق دون عذر مقبول يُعوَّض من لائحة الانتظار.",
+      "source": "D621 art.16",
+      "original_en": "Within how many days are successful candidates appointed? · a) 30 b) 60 c) 90 · ✅ b"
+    },
+    {
+      "id": 16,
+      "topic": "شروط الترشيح",
+      "question": "رفع السن الأقصى إلى 45 سنة يهم الأطر والدرجات المرتبة على الأقل في…",
+      "options": {
+        "a": "السلم 8",
+        "b": "السلم 10",
+        "c": "السلم 11"
+      },
+      "answer": "b",
+      "explanation": "حين يحدد النظام الأساسي الخاص 40 سنة، يُرفع السن الأقصى إلى 45 سنة للأطر والدرجات المرتبة على الأقل في سلم الأجور 10.",
+      "source": "D349 art.1",
+      "original_en": "Max age raised to 45 applies to grades ranked at least on… · a) scale 8 b) scale 10 c) scale 11 · ✅ b"
+    },
+    {
+      "id": 17,
+      "topic": "الغش",
+      "question": "إرسال شخص آخر ليجتاز المباراة مكانك يُعتبر…",
+      "options": {
+        "a": "خطأً إداريًا فقط",
+        "b": "جنحة يُعاقب عليها بالحبس",
+        "c": "أمرًا مسموحًا به بوكالة"
+      },
+      "answer": "b",
+      "explanation": "الغش في الامتحانات والمباريات العمومية جنحة، وانتحال شخصية المترشح من الأمثلة التي ينص عليها الظهير.",
+      "source": "DH060 ch.1–2",
+      "original_en": "Sending someone else to sit the exam in your place is… · a) an administrative fault only b) a délit punishable by prison c) allowed with a proxy · ✅ b"
+    },
+    {
+      "id": 18,
+      "topic": "الغش",
+      "question": "ما هي مدة الحبس المقررة للغش في المباريات؟",
+      "options": {
+        "a": "من شهر إلى 3 سنوات",
+        "b": "من سنة إلى 5 سنوات",
+        "c": "من 6 أشهر إلى سنة"
+      },
+      "answer": "a",
+      "explanation": "العقوبة من شهر واحد إلى 3 سنوات حبسًا و/أو غرامة.",
+      "source": "DH060 ch.2",
+      "original_en": "Prison range for exam fraud? · a) 1 month–3 years b) 1–5 years c) 6 months–1 year · ✅ a"
+    },
+    {
+      "id": 19,
+      "topic": "اللجنة والمراقبة",
+      "question": "من يتحقق من هوية المترشح قبل كل اختبار؟",
+      "options": {
+        "a": "رئيس لجنة المباراة",
+        "b": "لجنة المراقبة",
+        "c": "الشرطة"
+      },
+      "answer": "b",
+      "explanation": "لجنة المراقبة (3 أعضاء على الأقل في كل مركز) تتحقق من هوية كل مترشح قبل كل اختبار وتختم الأوراق في أظرفة.",
+      "source": "D621 art.14",
+      "original_en": "Who checks your identity before each test? · a) the jury president b) the supervision committee c) the police · ✅ b"
+    },
+    {
+      "id": 20,
+      "topic": "الإعلان والترشيح",
+      "question": "على أي بوابة يجب نشر إعلانات مباريات الجماعات (إلى جانب وسائل أخرى)؟",
+      "options": {
+        "a": "emploi-public.ma",
+        "b": "anapec.org",
+        "c": "men.gov.ma"
+      },
+      "answer": "a",
+      "explanation": "تُنشر في جريدتين وطنيتين وعلى emploi-public.ma وpncl.gov.ma، وعلى موقعي الجماعة والعمالة أو الإقليم إن وُجدا.",
+      "source": "A2699 art.2",
+      "original_en": "On which portal must commune concours ads be published (among others)? · a) emploi-public.ma b) anapec.org c) men.gov.ma · ✅ a"
+    },
+    {
+      "id": 21,
+      "topic": "الإطار القانوني",
+      "question": "أي نص يحدد القواعد المشتركة لمباريات التوظيف في الإدارات العمومية؟",
+      "options": {
+        "a": "المرسوم 2-11-621",
+        "b": "المرسوم 2-02-349",
+        "c": "الظهير 1-58-060"
+      },
+      "answer": "a",
+      "explanation": "المرسوم 2-11-621 يضع القواعد المشتركة لضمان الاستحقاق وتكافؤ الفرص؛ 2-02-349 يخص السن، و1-58-060 يخص الغش.",
+      "source": "D621",
+      "original_en": "Which decree sets the common rules for recruitment concours? · a) 2-11-621 b) 2-02-349 c) 1-58-060 · ✅ a"
+    },
+    {
+      "id": 22,
+      "topic": "مباريات الجماعات",
+      "question": "احسب: مباراة متصرف في جماعة، نقطة الكتابي 13 ونقطة الشفوي 8. هل يُرتَّب المترشح ضمن الناجحين؟",
+      "options": {
+        "a": "نعم، المعدل ≈ 11.33",
+        "b": "لا، لأن الشفوي أقل من 10",
+        "c": "لا، لأن الكتابي أقل من 14"
+      },
+      "answer": "a",
+      "explanation": "(13×4 + 8×2) ÷ 6 = 68 ÷ 6 ≈ 11.33 ≥ 10؛ الكتابي 13 ≥ 12، والشفوي 8 فوق عتبة الإقصاء 5.",
+      "source": "A2699 art.7–10",
+      "original_en": "Calculate: commune administrator, written 13, oral 8. Ranked? · a) yes, average ≈ 11.33 b) no, oral below 10 c) no, written below 14 · ✅ a"
+    },
+    {
+      "id": 23,
+      "topic": "الشروط العامة للوظيفة العمومية",
+      "question": "ما هو شرط الجنسية الذي يحدده النظام الأساسي العام للوظيفة العمومية؟",
+      "options": {
+        "a": "الجنسية المغربية",
+        "b": "أي جنسية مع الإقامة بالمغرب",
+        "c": "جنسية مغربية أو مغاربية"
+      },
+      "answer": "a",
+      "explanation": "لا يُعيَّن أحد في وظيفة عمومية إلا إذا كان مغربي الجنسية، وهو أول شروط الفصل 21.",
+      "source": "S008 art.21",
+      "original_en": "Which nationality condition does the General Civil Service Statute set? · a) Moroccan nationality b) any nationality with residence c) Moroccan or Maghreb · ✅ a"
+    },
+    {
+      "id": 24,
+      "topic": "الشروط العامة للوظيفة العمومية",
+      "question": "أي واحد من هذه ليس من الشروط الأربعة في الفصل 21 من النظام الأساسي العام؟",
+      "options": {
+        "a": "التمتع بالحقوق الوطنية والمروءة",
+        "b": "القدرة البدنية التي تتطلبها الوظيفة",
+        "c": "رخصة السياقة"
+      },
+      "answer": "c",
+      "explanation": "الشروط الأربعة: الجنسية المغربية، الحقوق الوطنية والمروءة، القدرة البدنية، ووضعية سليمة إزاء قانون الخدمة العسكرية.",
+      "source": "S008 art.21",
+      "original_en": "Which is NOT one of the 4 conditions of article 21 of the statute? · a) civil rights and good character b) physical fitness for the job c) a driving licence · ✅ c"
+    },
+    {
+      "id": 25,
+      "topic": "الشروط العامة للوظيفة العمومية",
+      "question": "ماذا يقع إذا رفض مترشح تم توظيفه الالتحاق بالمنصب الذي عُيِّن فيه؟",
+      "options": {
+        "a": "لا شيء",
+        "b": "يُشطب عليه من اللائحة بعد إنذاره",
+        "c": "يؤدي غرامة مالية"
+      },
+      "answer": "b",
+      "explanation": "المترشح المرخص بتوظيفه ملزم بقبول التعيين والمنصب؛ ورفض الالتحاق يؤدي إلى شطبه من اللائحة بعد إنذاره.",
+      "source": "S008 art.24",
+      "original_en": "What happens if a recruited candidate refuses to join the post given to them? · a) nothing b) struck off the list after a warning c) a fine · ✅ b"
+    },
+    {
+      "id": 26,
+      "topic": "الشروط العامة للوظيفة العمومية",
+      "question": "امتحانات التخرج في المعاهد التي تكوّن حصريًا لفائدة الإدارة تُعتبر…",
+      "options": {
+        "a": "مباراة",
+        "b": "تدريبًا",
+        "c": "لا قيمة لها في التوظيف"
+      },
+      "answer": "a",
+      "explanation": "التوظيف يتم بمسطرة تضمن المساواة، خاصة المباراة؛ وامتحانات التخرج في المعاهد التي تكوّن للإدارة وحدها تُعتبر مباراة.",
+      "source": "S008 art.22",
+      "original_en": "Graduation exams of institutes that train only for the administration count as… · a) a concours b) an internship c) nothing · ✅ a"
+    },
+    {
+      "id": 27,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "أي شهادة تخوّل اجتياز مباراة متصرف من الدرجة الثالثة؟",
+      "options": {
+        "a": "الباكالوريا",
+        "b": "الإجازة (الأساسية أو المهنية)",
+        "c": "الدكتوراه"
+      },
+      "answer": "b",
+      "explanation": "الإجازة أو الإجازة الأساسية أو المهنية، أو شهادة معادلة مدرجة في اللائحة.",
+      "source": "D377 art.8",
+      "original_en": "Which diploma gives access to the concours for administrator grade 3? · a) Baccalauréat b) Licence (fondamentale or professionnelle) c) Doctorate · ✅ b"
+    },
+    {
+      "id": 28,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "أي شهادة تخوّل اجتياز مباراة متصرف من الدرجة الثانية؟",
+      "options": {
+        "a": "دبلوم الدراسات الجامعية العامة (DEUG)",
+        "b": "الإجازة",
+        "c": "الماستر / DESA / DESS"
+      },
+      "answer": "c",
+      "explanation": "DESA أو DESS أو الماستر أو الماستر المتخصص، أو شهادة معادلة مدرجة في اللائحة.",
+      "source": "D377 art.9",
+      "original_en": "Which diploma gives access to the concours for administrator grade 2? · a) DEUG b) Licence c) Master / DESA / DESS · ✅ c"
+    },
+    {
+      "id": 29,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هو مجال السن لاجتياز مباراة المتصرفين (محسوبًا في فاتح يناير)؟",
+      "options": {
+        "a": "من 18 إلى 40 سنة",
+        "b": "من 18 إلى 45 سنة",
+        "c": "من 21 إلى 45 سنة"
+      },
+      "answer": "b",
+      "explanation": "18 سنة على الأقل و45 سنة على الأكثر، محسوبة في فاتح يناير من سنة المباراة.",
+      "source": "D377 art.13",
+      "original_en": "Age range for the administrator concours (on 1 January)? · a) 18–40 b) 18–45 c) 21–45 · ✅ b"
+    },
+    {
+      "id": 30,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هي الشهادة المطلوبة لمباراة مساعد إداري من الدرجة الثانية؟",
+      "options": {
+        "a": "الباكالوريا",
+        "b": "الإجازة",
+        "c": "الماستر"
+      },
+      "answer": "a",
+      "explanation": "الباكالوريا، أو شهادة مدرجة في اللائحة.",
+      "source": "D453",
+      "original_en": "Diploma for the administrative assistant grade 2 concours? · a) Baccalauréat b) Licence c) Master · ✅ a"
+    },
+    {
+      "id": 31,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هي الشهادة المطلوبة لمباراة محرر من الدرجة الرابعة؟",
+      "options": {
+        "a": "الباكالوريا",
+        "b": "DEUG أو DEUP أو DUT",
+        "c": "الماستر"
+      },
+      "answer": "b",
+      "explanation": "دبلوم الدراسات الجامعية العامة أو المهنية (DEUG / DEUP) أو دبلوم التكنولوجيا الجامعي (DUT)، أو شهادة معادلة.",
+      "source": "D454",
+      "original_en": "Diploma for the rédacteur grade 4 concours? · a) Bac b) DEUG, DEUP or DUT c) Master · ✅ b"
+    },
+    {
+      "id": 32,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هي الشهادة المطلوبة لمباراة تقني من الدرجة الرابعة؟",
+      "options": {
+        "a": "دبلوم التقني (من مؤسسة للتكوين المهني)",
+        "b": "الإجازة",
+        "c": "الباكالوريا فقط"
+      },
+      "answer": "a",
+      "explanation": "دبلوم التقني المسلَّم من مؤسسة للتكوين المهني، أو ما يعادله.",
+      "source": "D72 art.7",
+      "original_en": "Diploma for the technician grade 4 concours? · a) Diplôme de technicien (vocational training) b) Licence c) Bac only · ✅ a"
+    },
+    {
+      "id": 33,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هي الشهادة المطلوبة لمباراة تقني من الدرجة الثالثة؟",
+      "options": {
+        "a": "دبلوم التقني المتخصص",
+        "b": "الماستر",
+        "c": "الباكالوريا"
+      },
+      "answer": "a",
+      "explanation": "دبلوم التقني المتخصص، أو ما يعادله.",
+      "source": "D72 art.8",
+      "original_en": "Diploma for the technician grade 3 concours? · a) Diplôme de technicien spécialisé b) Master c) Bac · ✅ a"
+    },
+    {
+      "id": 34,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هي الشهادة المطلوبة لمباراة مساعد تقني من الدرجة الثانية؟",
+      "options": {
+        "a": "شهادة التأهيل المهني",
+        "b": "الإجازة",
+        "c": "DUT"
+      },
+      "answer": "a",
+      "explanation": "شهادة التأهيل المهني، أو شهادة مدرجة في اللائحة.",
+      "source": "D452",
+      "original_en": "Diploma for the technical assistant grade 2 concours? · a) Certificat de qualification professionnelle b) Licence c) DUT · ✅ a"
+    },
+    {
+      "id": 35,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ما هو السن الأقصى لمباريات المحررين والتقنيين والمساعدين؟",
+      "options": {
+        "a": "35 سنة دون أي تمديد",
+        "b": "40 سنة، تُمدَّد بمدة الخدمات المعتبرة في التقاعد دون تجاوز 45",
+        "c": "50 سنة"
+      },
+      "answer": "b",
+      "explanation": "الحد الأعلى 40 سنة، ويُمدَّد بمدة الخدمات التي تُحتسب أو يمكن أن تُحتسب في التقاعد، دون تجاوز 45 سنة.",
+      "source": "D454, D72 art.12, D452, D453",
+      "original_en": "Upper age for rédacteur, technician and assistant concours? · a) 35, never extended b) 40, extendable by pension-valid service up to 45 c) 50 · ✅ b"
+    },
+    {
+      "id": 36,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "كم تدوم فترة التدريب للمتصرف أو المساعد الإداري الموظَّف حديثًا بالمباراة؟",
+      "options": {
+        "a": "3 أشهر",
+        "b": "سنة كاملة، قابلة للتمديد مرة واحدة",
+        "c": "سنتان ثابتتان"
+      },
+      "answer": "b",
+      "explanation": "يُعيَّن الناجحون متدربين ولا يُرسَّمون إلا بعد سنة كاملة، قابلة للتمديد مرة واحدة.",
+      "source": "D377 art.15, D453",
+      "original_en": "How long is the probation (stage) of a newly recruited administrator or administrative assistant? · a) 3 months b) 1 full year, extendable once c) 2 years fixed · ✅ b"
+    },
+    {
+      "id": 37,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "ماذا يقع للمتدرب الذي لم يُرسَّم بعد السنة الثانية من التدريب؟",
+      "options": {
+        "a": "يُرسَّم تلقائيًا",
+        "b": "يُعفى، أو يُرجَع إلى إطاره الأصلي إن كان موظفًا من قبل",
+        "c": "يقضي سنة أخرى من التدريب"
+      },
+      "answer": "b",
+      "explanation": "إذا لم يُرسَّم بعد السنة الثانية يُعفى، أو يُرجَع إلى إطاره الأصلي إن كان ينتمي من قبل إلى الإدارة.",
+      "source": "D377 art.15",
+      "original_en": "Not confirmed after the second probation year? · a) automatic confirmation b) dismissed, or returned to their former corps if already in the administration c) another year · ✅ b"
+    },
+    {
+      "id": 38,
+      "topic": "مهام المتصرفين",
+      "question": "أي واحدة من هذه المهام من المهام الرسمية للمتصرفين؟",
+      "options": {
+        "a": "تصور السياسات العمومية وتنفيذها وتقييمها",
+        "b": "التدريس في المدارس",
+        "c": "افتحاص الشركات الخاصة"
+      },
+      "answer": "a",
+      "explanation": "تحت سلطة رئيس الإدارة: تصور السياسات العمومية وتنفيذها وتقييمها، تأطير المصالح وتنسيقها، إعداد البرامج القطاعية، وتأطير الموظفين وتكوينهم.",
+      "source": "D377 art.3",
+      "original_en": "Which is one of the official tasks of administrators? · a) design, implement and evaluate public policies b) teach in schools c) audit private companies · ✅ a"
+    },
+    {
+      "id": 39,
+      "topic": "الشهادات والسن حسب الدرجة",
+      "question": "درجة متصرف من الدرجة الثالثة تُرتَّب في أي سلم للأجور؟",
+      "options": {
+        "a": "السلم 9",
+        "b": "السلم 10",
+        "c": "السلم 11"
+      },
+      "answer": "b",
+      "explanation": "متصرف من الدرجة الثالثة يعادل السلم 10، ومتصرف من الدرجة الثانية يعادل السلم 11.",
+      "source": "D377 art.17",
+      "original_en": "Administrator grade 3 is treated as which salary scale? · a) 9 b) 10 c) 11 · ✅ b"
+    },
+    {
+      "id": 40,
+      "topic": "التربية الوطنية",
+      "question": "للتوظيف كأستاذ (الدرجة الثانية) حسب النظام الأساسي للتربية الوطنية 2024، يجب…",
+      "options": {
+        "a": "الإجازة فقط",
+        "b": "شهادة الأهلية التربوية (certificat d'aptitude pédagogique) من CRMEF، يُلج بمباراة",
+        "c": "الماستر"
+      },
+      "answer": "b",
+      "explanation": "يُوظَّف أطر التدريس من الدرجة الثانية من بين حاملي هذه الشهادة المسلَّمة من المراكز الجهوية لمهن التربية والتكوين، والولوج إليها بمباراة.",
+      "source": "D140 art.38",
+      "original_en": "To be recruited as a teacher (grade 2) under the 2024 Education statute, you need… · a) only a Licence b) the certificat d'aptitude pédagogique from a CRMEF, entered by concours c) a Master · ✅ b"
+    },
+    {
+      "id": 41,
+      "topic": "التربية الوطنية",
+      "question": "أي شهادة تفتح مباراة ولوج مسلك تكوين الأساتذة بالمراكز الجهوية (CRMEF)؟",
+      "options": {
+        "a": "الباكالوريا",
+        "b": "إجازة في التربية، أو إجازة المسار الجامعي للتربية، أو إجازة أساسية أو مهنية، أو ما يعادلها",
+        "c": "DUT"
+      },
+      "answer": "b",
+      "explanation": "الإجازة في التربية أو إجازة المسار الجامعي للتربية أو الإجازة الأساسية أو المهنية، أو شهادة معادلة أو مدرجة في اللائحة.",
+      "source": "D140 art.38",
+      "original_en": "Which diploma opens the CRMEF teacher-track concours? · a) Bac b) a Licence (education, university education track, fondamentale or professionnelle) or equivalent c) DUT · ✅ b"
+    },
+    {
+      "id": 42,
+      "topic": "التربية الوطنية",
+      "question": "ما هي الشهادة المطلوبة لمباراة مساعد تربوي من الدرجة الرابعة (التربية الوطنية)؟",
+      "options": {
+        "a": "DEUG / DEUP أو دبلوم التقني",
+        "b": "الماستر",
+        "c": "الباكالوريا"
+      },
+      "answer": "a",
+      "explanation": "DEUG أو DEUP أو ما يعادلهما، أو دبلوم التقني، أو شهادة مدرجة في اللائحة.",
+      "source": "D140 art.40",
+      "original_en": "Diploma for educational assistant grade 4 (Education)? · a) DEUG / DEUP or diplôme de technicien b) Master c) Bac · ✅ a"
+    },
+    {
+      "id": 43,
+      "topic": "الشروط العامة للوظيفة العمومية",
+      "question": "أين يجب نشر نتائج الامتحانات والمباريات حسب تعديل 2024 للنظام الأساسي العام؟",
+      "options": {
+        "a": "في الجرائد فقط",
+        "b": "بمقرات الإدارات وعلى مواقعها الإلكترونية",
+        "c": "عبر رسائل SMS"
+      },
+      "answer": "b",
+      "explanation": "تُنشر نتائج الامتحانات والمباريات والتعيينات والترقيات بمقرات الإدارات وعلى مواقعها الإلكترونية.",
+      "source": "S008 art.25",
+      "original_en": "Where must exam and concours results be published, per the 2024 amendment of the statute? · a) only in newspapers b) at the administrations' premises and on their websites c) by SMS · ✅ b"
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+  "docs": {
+    "D621": {
+      "title": "المرسوم 2-11-621 — شروط وكيفيات تنظيم مباريات التوظيف",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/8321-D%C3%A9cret-n-2-11-621-du-28-hija-1432-25-novembre-20.aspx"
+    },
+    "A2699": {
+      "title": "قرار وزير الداخلية 13-2699 — مباريات التوظيف في الجماعات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/9003-Arr%C3%AAt%C3%A9-du-minist%C3%A8re-dint%C3%A9rieur-n--13-2699-du-9-k.aspx"
+    },
+    "D349": {
+      "title": "المرسوم 2-02-349 — السن الأقصى للتوظيف",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/365-Arr%C3%AAt%C3%A9.aspx"
+    },
+    "DH060": {
+      "title": "الظهير 1-58-060 — زجر الغش في الامتحانات والمباريات العمومية",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/169-D%C3%A9cret.aspx"
+    },
+    "S008": {
+      "title": "الظهير 1-58-008 — النظام الأساسي العام للوظيفة العمومية",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/122-D%C3%A9cret.aspx"
+    },
+    "D377": {
+      "title": "المرسوم 2-06-377 — هيئة المتصرفين المشتركة بين الوزارات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/5442-D%C3%A9cret.aspx"
+    },
+    "D454": {
+      "title": "المرسوم 2-10-454 — هيئة المحررين المشتركة بين الوزارات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/5463-D%C3%A9cret.aspx"
+    },
+    "D72": {
+      "title": "المرسوم 2-05-72 — هيئة التقنيين المشتركة بين الوزارات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/214-D%C3%A9cret.aspx"
+    },
+    "D452": {
+      "title": "المرسوم 2-10-452 — هيئة المساعدين التقنيين",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/5461-D%C3%A9cret.aspx"
+    },
+    "D453": {
+      "title": "المرسوم 2-10-453 — هيئة المساعدين الإداريين",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/5462-D%C3%A9cret.aspx"
+    },
+    "D140": {
+      "title": "المرسوم 2-24-140 — النظام الأساسي لموظفي التربية الوطنية",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/10606-D%C3%A9cret-n-2-24-140-du-13-cha%C3%A2bane-1445-23-f%C3%A9vrier.aspx"
+    },
+    "D535": {
+      "title": "المرسوم 2-17-535 — هيئة الممرضين وتقنيي الصحة المشتركة بين الوزارات (تعديل 2026)",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/10312-D%C3%A9cret-n-2-17-535-du-7-moharrem-1439-28-septembr.aspx"
+    },
+    "D471": {
+      "title": "المرسوم 2-11-471 — هيئة المهندسين والمهندسين المعماريين المشتركة بين الوزارات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/8241-D%C3%A9cret-n-2-11-471-du-15-chaoual-1432-14-septembr.aspx"
+    },
+    "D429": {
+      "title": "المرسوم 2-19-429 — النظام الأساسي الخاص بموظفي الأمن الوطني (ج.ر. 6781، 2019)",
+      "url": "https://concours.dgsn.gov.ma/Pages/ConvocationHandler.ashx?type=decret429"
+    },
+    "D651": {
+      "title": "المرسوم 2-99-651 — هيئة الأطباء والصيادلة وجراحي الأسنان المشتركة بين الوزارات",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/165-D%C3%A9cret.aspx"
+    },
+    "D473": {
+      "title": "المرسوم 2-11-473 — النظام الأساسي الخاص بهيئة كتابة الضبط (محين 2024)",
+      "url": "https://bdj.mmsp.gov.ma/Front/ar/PrintDocument.aspx?id_doc=8221"
+    },
+    "D698": {
+      "title": "المرسوم 2-23-698 — النظام الأساسي الخاص بموظفي وزارة الاقتصاد والمالية (2024)",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/10615-D%C3%A9cret-n-2-23-698-du-10-moharrem-1446-16-juillet.aspx"
+    },
+    "DOU453": {
+      "title": "المرسوم 2-19-453 — هيئة موظفي إدارة الجمارك والضرائب غير المباشرة",
+      "url": "https://bdj.mmsp.gov.ma/Ar/Document/10453-D%C3%A9cret-n-2-19-2020-du-7-joumada-I-1442-22-septem.aspx"
+    },
+    "EM1": {
+      "title": "دليل التسجيل في بوابة emploi-public.ma خطوة بخطوة",
+      "url": "https://www.enableme.ma/ar/شرط/دليلك-للتسجيل-في-بوابة-التشغيل-العمومي-بالمغرب-خطوة-بخطوة-12727",
+      "secondary": true
+    },
+    "EM2": {
+      "title": "أسرار النجاح في الامتحان الشفوي (تجربة مترشح ناجح)",
+      "url": "https://www.enableme.ma/ar/شرط/أسرار-النجاح-في-الامتحان-الشفوي-للمباراة-الموحدة-للأشخاص-في-وضعية-إعاقة-2025-12831",
+      "secondary": true
+    },
+    "RFC791": {
+      "title": "RFC 791 — Internet Protocol (IPv4)",
+      "url": "https://www.rfc-editor.org/rfc/rfc791",
+      "tech": true
+    },
+    "PY3": {
+      "title": "Python 3 — Built-in Functions (docs.python.org)",
+      "url": "https://docs.python.org/3/library/functions.html",
+      "tech": true
+    },
+    "NISTB1": {
+      "title": "NIST — Prefixes for binary multiples (IEC)",
+      "url": "https://physics.nist.gov/cuu/Units/binary.html",
+      "tech": true
+    },
+    "RFC20": {
+      "title": "RFC 20 — ASCII format for Network Interchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc20",
+      "tech": true
+    },
+    "JLS21": {
+      "title": "Java Language Specification, Java SE 21",
+      "url": "https://docs.oracle.com/javase/specs/jls/se21/html/index.html",
+      "tech": true
+    },
+    "PYFP1": {
+      "title": "Python 3 — Floating-Point Arithmetic (tutorial)",
+      "url": "https://docs.python.org/3/tutorial/floatingpoint.html",
+      "tech": true
+    },
+    "MAN1": {
+      "title": "Linux man-pages (man7.org)",
+      "url": "https://man7.org/linux/man-pages/index.html",
+      "tech": true
+    },
+    "POSIX1": {
+      "title": "POSIX.1-2024 — Shell Command Language",
+      "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html",
+      "tech": true
+    },
+    "X200": {
+      "title": "UIT-T X.200 / ISO 7498-1 — Modèle de référence OSI",
+      "url": "https://www.itu.int/rec/T-REC-X.200-199407-I/fr",
+      "tech": true
+    },
+    "RFC8200": {
+      "title": "RFC 8200 — IPv6 Specification",
+      "url": "https://www.rfc-editor.org/rfc/rfc8200",
+      "tech": true
+    },
+    "RFC1918": {
+      "title": "RFC 1918 — Address Allocation for Private Internets",
+      "url": "https://www.rfc-editor.org/rfc/rfc1918",
+      "tech": true
+    },
+    "RFC4632": {
+      "title": "RFC 4632 — CIDR",
+      "url": "https://www.rfc-editor.org/rfc/rfc4632",
+      "tech": true
+    },
+    "RFC768": {
+      "title": "RFC 768 — User Datagram Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc768",
+      "tech": true
+    },
+    "RFC9293": {
+      "title": "RFC 9293 — Transmission Control Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc9293",
+      "tech": true
+    },
+    "IANA1": {
+      "title": "IANA — Service Name and Port Number Registry",
+      "url": "https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml",
+      "tech": true
+    },
+    "RFC1034": {
+      "title": "RFC 1034 — Domain Names, Concepts",
+      "url": "https://www.rfc-editor.org/rfc/rfc1034",
+      "tech": true
+    },
+    "RFC2131": {
+      "title": "RFC 2131 — DHCP",
+      "url": "https://www.rfc-editor.org/rfc/rfc2131",
+      "tech": true
+    },
+    "RFC826": {
+      "title": "RFC 826 — Address Resolution Protocol",
+      "url": "https://www.rfc-editor.org/rfc/rfc826",
+      "tech": true
+    },
+    "PG17": {
+      "title": "PostgreSQL 17 Documentation (SQL)",
+      "url": "https://www.postgresql.org/docs/17/index.html",
+      "tech": true
+    },
+    "DADS1": {
+      "title": "NIST — Dictionary of Algorithms and Data Structures",
+      "url": "https://xlinux.nist.gov/dads/",
+      "tech": true
+    },
+    "C11": {
+      "title": "ISO/IEC 9899:2011 (C11), brouillon N1570",
+      "url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf",
+      "tech": true
+    },
+    "JDK21": {
+      "title": "Java SE 21 API — java.lang.String",
+      "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html",
+      "tech": true
+    },
+    "PY2": {
+      "title": "Python 3 — Built-in Types (docs.python.org)",
+      "url": "https://docs.python.org/3/library/stdtypes.html",
+      "tech": true
+    },
+    "PY4": {
+      "title": "Python 3 — Language Reference (docs.python.org)",
+      "url": "https://docs.python.org/3/reference/index.html",
+      "tech": true
+    },
+    "WHATWG1": {
+      "title": "WHATWG — HTML Living Standard",
+      "url": "https://html.spec.whatwg.org/multipage/",
+      "tech": true
+    },
+    "MDN1": {
+      "title": "MDN Web Docs — CSS",
+      "url": "https://developer.mozilla.org/fr/docs/Web/CSS",
+      "tech": true
+    },
+    "ECMA262": {
+      "title": "ECMA-262 — ECMAScript Language Specification",
+      "url": "https://tc39.es/ecma262/",
+      "tech": true
+    },
+    "RFC9110": {
+      "title": "RFC 9110 — HTTP Semantics",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110",
+      "tech": true
+    },
+    "NIST1": {
+      "title": "NIST CSRC — Glossary",
+      "url": "https://csrc.nist.gov/glossary",
+      "tech": true
+    },
+    "FIPS197": {
+      "title": "FIPS 197 — Advanced Encryption Standard (AES)",
+      "url": "https://csrc.nist.gov/pubs/fips/197/final",
+      "tech": true
+    },
+    "FIPS180": {
+      "title": "FIPS 180-4 — Secure Hash Standard",
+      "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "tech": true
+    },
+    "OWASP21": {
+      "title": "OWASP Top 10:2021",
+      "url": "https://owasp.org/Top10/2021/",
+      "tech": true
+    },
+    "CNDP1": {
+      "title": "CNDP — Loi 09-08 (cndp.ma)",
+      "url": "https://www.cndp.ma/loi-09-08/",
+      "tech": true
+    },
+    "DGSSI1": {
+      "title": "DGSSI — Loi 05-20 relative à la cybersécurité (dgssi.gov.ma)",
+      "url": "https://www.dgssi.gov.ma/",
+      "tech": true
+    },
+    "SCRUM20": {
+      "title": "The Scrum Guide (2020)",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "tech": true
+    },
+    "UML25": {
+      "title": "OMG — UML 2.5.1 Specification",
+      "url": "https://www.omg.org/spec/UML/2.5.1",
+      "tech": true
+    },
+    "GIT1": {
+      "title": "Git — Reference documentation (git-scm.com)",
+      "url": "https://git-scm.com/docs",
+      "tech": true
+    },
+    "MSX3": {
+      "title": "Microsoft Support — Références relatives, absolues et mixtes",
+      "url": "https://support.microsoft.com/fr-fr/office/basculer-entre-r%C3%A9f%C3%A9rences-relatives-absolues-et-mixtes-dfec08cd-ae65-4f56-839e-5f0d8d0baca9",
+      "tech": true
+    },
+    "MSX2": {
+      "title": "Microsoft Support — Fonction RECHERCHEV",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-recherchev-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+      "tech": true
+    },
+    "MSX4": {
+      "title": "Microsoft Support — Fonction NB.SI",
+      "url": "https://support.microsoft.com/fr-fr/office/nb-si-nb-si-fonction-e0de10c6-f885-4e71-abb4-1f464816df34",
+      "tech": true
+    },
+    "MSX5": {
+      "title": "Microsoft Support — Fonction SI",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-si-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2",
+      "tech": true
+    },
+    "MSX6": {
+      "title": "Microsoft Support — Fonction SOMME",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-somme-043e1c7d-7726-4e80-8f32-07b23e057f89",
+      "tech": true
+    },
+    "MSX7": {
+      "title": "Microsoft Support — Fonction MOYENNE",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-moyenne-047bac88-d466-426c-a32b-8f33eb960cf6",
+      "tech": true
+    },
+    "MSX8": {
+      "title": "Microsoft Support — Fonction MAX",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-max-e0012414-9ac8-4b34-9a47-73e662c08098",
+      "tech": true
+    },
+    "MSX9": {
+      "title": "Microsoft Support — Fonction ARRONDI",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-arrondi-c018c5d8-40fb-4053-90b1-b3e7f61a213c",
+      "tech": true
+    },
+    "MSX10": {
+      "title": "Microsoft Support — Fonction SOMME.SI",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-somme-si-169b8c99-c05c-4483-a712-1697a653039b",
+      "tech": true
+    },
+    "MSX11": {
+      "title": "Microsoft Support — Fonction NBVAL",
+      "url": "https://support.microsoft.com/fr-fr/office/nbval-nbval-fonction-7dc98875-d5c1-46f1-9a82-53f3219e2509",
+      "tech": true
+    },
+    "MSX12": {
+      "title": "Microsoft Support — Fonction ET",
+      "url": "https://support.microsoft.com/fr-fr/office/fonction-et-5f19b2e8-e1df-4408-897a-ce285a19e9d9",
+      "tech": true
+    },
+    "PYM1": {
+      "title": "Python 3 — Module math (docs.python.org)",
+      "url": "https://docs.python.org/3/library/math.html",
+      "tech": true
+    },
+    "LO113": {
+      "title": "القانون التنظيمي 113.14 المتعلق بالجماعات (ظهير 1.15.85، ج.ر. 6380 بتاريخ 23 يوليوز 2015) — النص المحين، وزارة العدل",
+      "url": "https://adala.justice.gov.ma/api/uploads/2025/03/19/%D8%B8%D9%80%D9%87%D9%8A%D8%B1%20%D8%B4%D9%80%D8%B1%D9%8A%D9%81%20%D8%B1%D9%82%D9%85%201.15.85%20%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%20%D8%B1%D9%82%D9%85%20113.14%20%D8%A7%D9%84%D9%85%D8%AA%D8%B9%D9%84%D9%82%20%D8%A8%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-1742382816926.pdf"
+    }
+  },
+  "domains": [
+    {
+      "id": "general",
+      "name": "القواعد العامة للمباريات",
+      "short": "القواعد العامة",
+      "icon": "📜",
+      "theme": "violet",
+      "description": "الإعلان، ملف الترشيح، اللجنة، المراقبة، النتائج ولائحة الانتظار: القواعد اللي كتطبق على جميع الإدارات.",
+      "topics": [
+        "الإطار القانوني",
+        "الإعلان والترشيح",
+        "اللجنة والمراقبة",
+        "النتائج والتعيين"
+      ],
+      "docs": [
+        "D621",
+        "EM1",
+        "EM2"
+      ]
+    },
+    {
+      "id": "communes",
+      "name": "مباريات الجماعات",
+      "short": "الجماعات",
+      "icon": "🏛️",
+      "theme": "blue",
+      "description": "الكتابي والشفوي، المعاملات، النقطة الإقصائية والمعدل: نموذج الجماعات كما فالقرار 13-2699.",
+      "topics": [
+        "مباريات الجماعات"
+      ],
+      "docs": [
+        "A2699"
+      ]
+    },
+    {
+      "id": "conditions",
+      "name": "شروط الولوج والسن",
+      "short": "الشروط والسن",
+      "icon": "🪪",
+      "theme": "yellow",
+      "description": "الجنسية، الحقوق الوطنية، القدرة البدنية، الخدمة العسكرية، والسن الأقصى للتوظيف.",
+      "topics": [
+        "الشروط العامة للوظيفة العمومية",
+        "شروط الترشيح"
+      ],
+      "docs": [
+        "S008",
+        "D349"
+      ]
+    },
+    {
+      "id": "corps",
+      "name": "الهيئات المشتركة بين الوزارات",
+      "short": "الهيئات المشتركة",
+      "icon": "🎓",
+      "theme": "pink",
+      "description": "متصرف، محرر، تقني، مساعد إداري وتقني: الشهادة المطلوبة، السن، التدريب، ومهام المتصرفين.",
+      "topics": [
+        "الشهادات والسن حسب الدرجة",
+        "مهام المتصرفين"
+      ],
+      "docs": [
+        "D377",
+        "D454",
+        "D72",
+        "D452",
+        "D453"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "التربية الوطنية",
+      "short": "التربية الوطنية",
+      "icon": "🍎",
+      "theme": "lilac",
+      "description": "ولوج مهن التدريس عبر CRMEF والشهادات المطلوبة حسب النظام الأساسي 2024.",
+      "topics": [
+        "التربية الوطنية"
+      ],
+      "docs": [
+        "D140"
+      ]
+    },
+    {
+      "id": "fraud",
+      "name": "الغش والعقوبات",
+      "short": "الغش",
+      "icon": "⚖️",
+      "theme": "paper",
+      "description": "شنو كيتعتبر غش فالمباريات، والعقوبات اللي كيقررها الظهير 1-58-060.",
+      "topics": [
+        "الغش"
+      ],
+      "docs": [
+        "DH060"
+      ]
+    },
+    {
+      "id": "police",
+      "name": "الأمن الوطني (الشرطة)",
+      "short": "الأمن الوطني",
+      "icon": "👮",
+      "theme": "blue",
+      "description": "QCM على النظام الأساسي ديال موظفي الأمن الوطني (المرسوم 2.19.429): الأسلاك والدرجات، شروط المباريات والسن، الطول والنظر والسمع، التكوين والترقي.",
+      "topics": [
+        "أسلاك ودرجات الشرطة",
+        "ولوج مباريات الشرطة",
+        "الشروط البدنية والصحية",
+        "التكوين والترقي والتعويضات"
+      ],
+      "docs": [
+        "D429"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "الصحة (الممرضون والأطباء)",
+      "short": "الصحة",
+      "icon": "🩺",
+      "theme": "pink",
+      "description": "QCM على النظام الأساسي ديال هيئة الممرضين وتقنيي الصحة (خريجي ISPITS، المرسوم 2-17-535 محين 2026) وديال الأطباء والصيادلة وجراحي الأسنان (المرسوم 2-99-651): الأطر والمهام، السن والشهادات، التمرين، الدرجات والتعويضات.",
+      "topics": [
+        "هيئة الممرضين وتقنيي الصحة",
+        "ولوج مباريات الممرضين",
+        "الدرجات والترقي والتعويضات",
+        "الأطباء والصيادلة وجراحو الأسنان"
+      ],
+      "docs": [
+        "D535",
+        "D651"
+      ]
+    },
+    {
+      "id": "justice",
+      "name": "العدل (كتابة الضبط)",
+      "short": "كتابة الضبط",
+      "icon": "⚖️",
+      "theme": "yellow",
+      "description": "QCM على النظام الأساسي ديال هيئة كتابة الضبط (المرسوم 2-11-473 محين 2025): المنتدبون والمحررون القضائيون وكتاب الضبط، اليمين والواجبات، الشهادات والسن، الترقي والتعويضات.",
+      "topics": [
+        "أطر ودرجات كتابة الضبط",
+        "اليمين والواجبات",
+        "ولوج مباريات كتابة الضبط",
+        "الترقي والتعويضات في كتابة الضبط"
+      ],
+      "docs": [
+        "D473"
+      ]
+    },
+    {
+      "id": "lo113",
+      "name": "الجماعات الترابية (القانون التنظيمي 113.14)",
+      "short": "القانون 113.14",
+      "icon": "🏘️",
+      "theme": "lilac",
+      "description": "QCM على القانون التنظيمي 113.14 المتعلق بالجماعات: المبادئ، المجلس والرئيس وصلاحياته، الدورات والنصاب، الاستقالة والعزل والحل، الاختصاصات والمراقبة والعرائض، الميزانية، التعاون والحكامة. مفيد لمباريات موظفي الجماعات.",
+      "topics": [
+        "الجماعة ومبادئ تدبيرها",
+        "مجلس الجماعة ورئيسه",
+        "صلاحيات رئيس مجلس الجماعة",
+        "دورات المجلس والمداولات",
+        "الاستقالة والعزل وحل المجلس",
+        "الاختصاصات والرقابة والعرائض",
+        "ميزانية الجماعة",
+        "التعاون والحكامة والتدقيق"
+      ],
+      "docs": [
+        "LO113"
+      ]
+    },
+    {
+      "id": "informatique",
+      "name": "المعلوميات (Informatique)",
+      "short": "المعلوميات",
+      "icon": "💻",
+      "theme": "blue",
+      "description": "QCM بالفرنسية فـ12 مواضيع: الشبكات، SQL، Linux، C، Java، Python، الويب، الأمن المعلوماتي، UML وGit، Excel. كل جواب مع المرجع التقني ديالو.",
+      "topics": [
+        "Informatique générale",
+        "Systèmes & Linux",
+        "Réseaux",
+        "Bases de données & SQL",
+        "Algorithmique",
+        "Langage C",
+        "Java & POO",
+        "Python",
+        "Web : HTML, CSS, JS",
+        "Sécurité informatique",
+        "Génie logiciel & Git",
+        "Bureautique (Excel)"
+      ],
+      "docs": [
+        "RFC791",
+        "PY3",
+        "NISTB1",
+        "RFC20",
+        "JLS21",
+        "PYFP1",
+        "MAN1",
+        "POSIX1",
+        "X200",
+        "RFC8200",
+        "RFC1918",
+        "RFC4632",
+        "RFC768",
+        "RFC9293",
+        "IANA1",
+        "RFC1034",
+        "RFC2131",
+        "RFC826",
+        "PG17",
+        "DADS1",
+        "PYM1",
+        "PY4",
+        "C11",
+        "JDK21",
+        "PY2",
+        "WHATWG1",
+        "MDN1",
+        "ECMA262",
+        "RFC9110",
+        "NIST1",
+        "FIPS197",
+        "FIPS180",
+        "OWASP21",
+        "CNDP1",
+        "DGSSI1",
+        "SCRUM20",
+        "UML25",
+        "GIT1",
+        "MSX3",
+        "MSX2",
+        "MSX4",
+        "MSX5",
+        "MSX6",
+        "MSX7",
+        "MSX8",
+        "MSX9",
+        "MSX10",
+        "MSX11",
+        "MSX12"
+      ]
+    }
+  ]
+}

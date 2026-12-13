@@ -1,0 +1,2712 @@
+{
+ "bank": "Informatique — questions originales, chacune vérifiée sur sa référence officielle",
+ "updated": "2026-12-12",
+ "sources": {
+  "RFC791": "RFC 791 — Internet Protocol (IPv4)",
+  "RFC20": "RFC 20 — ASCII format for Network Interchange",
+  "NISTB1": "NIST — Prefixes for binary multiples (IEC)",
+  "PY2": "Python 3 — Built-in Types (docs.python.org)",
+  "PY3": "Python 3 — Built-in Functions (docs.python.org)",
+  "PY4": "Python 3 — Language Reference (docs.python.org)",
+  "PYFP1": "Python 3 — Floating-Point Arithmetic (tutorial)",
+  "JLS21": "Java Language Specification, Java SE 21",
+  "JDK21": "Java SE 21 API — java.lang.String",
+  "C11": "ISO/IEC 9899:2011 (C11), brouillon N1570",
+  "MAN1": "Linux man-pages (man7.org)",
+  "POSIX1": "POSIX.1-2024 — Shell Command Language",
+  "X200": "UIT-T X.200 / ISO 7498-1 — Modèle de référence OSI",
+  "RFC8200": "RFC 8200 — IPv6 Specification",
+  "RFC1918": "RFC 1918 — Address Allocation for Private Internets",
+  "RFC4632": "RFC 4632 — CIDR",
+  "RFC768": "RFC 768 — User Datagram Protocol",
+  "RFC9293": "RFC 9293 — Transmission Control Protocol",
+  "IANA1": "IANA — Service Name and Port Number Registry",
+  "RFC1034": "RFC 1034 — Domain Names, Concepts",
+  "RFC2131": "RFC 2131 — DHCP",
+  "RFC826": "RFC 826 — Address Resolution Protocol",
+  "RFC9110": "RFC 9110 — HTTP Semantics",
+  "PG17": "PostgreSQL 17 Documentation (SQL)",
+  "DADS1": "NIST — Dictionary of Algorithms and Data Structures",
+  "WHATWG1": "WHATWG — HTML Living Standard",
+  "MDN1": "MDN Web Docs — CSS",
+  "ECMA262": "ECMA-262 — ECMAScript Language Specification",
+  "OWASP21": "OWASP Top 10:2021",
+  "NIST1": "NIST CSRC — Glossary",
+  "FIPS197": "FIPS 197 — Advanced Encryption Standard (AES)",
+  "FIPS180": "FIPS 180-4 — Secure Hash Standard",
+  "UML25": "OMG — UML 2.5.1 Specification",
+  "SCRUM20": "The Scrum Guide (2020)",
+  "GIT1": "Git — Reference documentation (git-scm.com)",
+  "MSX2": "Microsoft Support — Fonction RECHERCHEV",
+  "MSX3": "Microsoft Support — Références relatives, absolues et mixtes",
+  "MSX4": "Microsoft Support — Fonction NB.SI",
+  "MSX5": "Microsoft Support — Fonction SI",
+  "CNDP1": "CNDP — Loi 09-08 (cndp.ma)",
+  "DGSSI1": "DGSSI — Loi 05-20 relative à la cybersécurité (dgssi.gov.ma)",
+  "MSX6": "Microsoft Support — Fonction SOMME",
+  "MSX7": "Microsoft Support — Fonction MOYENNE",
+  "MSX8": "Microsoft Support — Fonction MAX",
+  "MSX9": "Microsoft Support — Fonction ARRONDI",
+  "MSX10": "Microsoft Support — Fonction SOMME.SI",
+  "MSX11": "Microsoft Support — Fonction NBVAL",
+  "MSX12": "Microsoft Support — Fonction ET",
+  "PYM1": "Python 3 — Module math (docs.python.org)"
+ },
+ "questions": [
+  {
+   "id": 1001,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Combien de bits contient un octet ?",
+   "options": {
+    "a": "8",
+    "b": "4",
+    "c": "16",
+    "d": "32"
+   },
+   "answer": "a",
+   "explanation": "Un octet est un groupe de 8 bits (« eight bit byte »).",
+   "source": "RFC791 Glossary"
+  },
+  {
+   "id": 1002,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Que vaut le nombre binaire 1011 en décimal ?",
+   "options": {
+    "a": "9",
+    "b": "11",
+    "c": "10",
+    "d": "13"
+   },
+   "answer": "b",
+   "explanation": "1×8 + 0×4 + 1×2 + 1×1 = 11. En Python, int('1011', 2) donne 11.",
+   "source": "PY3 int()"
+  },
+  {
+   "id": 1003,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Que vaut le nombre hexadécimal FF en décimal ?",
+   "options": {
+    "a": "15",
+    "b": "256",
+    "c": "1515",
+    "d": "255"
+   },
+   "answer": "d",
+   "explanation": "F = 15, donc FF = 15×16 + 15 = 255. En Python, int('FF', 16) donne 255.",
+   "source": "PY3 int()"
+  },
+  {
+   "id": 1004,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Combien d'octets contient 1 kibioctet (1 Kio) ?",
+   "options": {
+    "a": "1000",
+    "b": "1 000 000",
+    "c": "1024",
+    "d": "8"
+   },
+   "answer": "c",
+   "explanation": "Le préfixe binaire kibi (Ki) vaut 2¹⁰ = 1024. Le préfixe kilo (k) vaut 10³ = 1000.",
+   "source": "NISTB1"
+  },
+  {
+   "id": 1005,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Combien de valeurs différentes peut-on coder avec 10 bits ?",
+   "options": {
+    "a": "10",
+    "b": "1024",
+    "c": "100",
+    "d": "512"
+   },
+   "answer": "b",
+   "explanation": "Avec n bits on code 2ⁿ valeurs : 2¹⁰ = 1024.",
+   "source": "NISTB1"
+  },
+  {
+   "id": 1006,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Sur combien de bits est défini le code ASCII standard ?",
+   "options": {
+    "a": "8 bits",
+    "b": "16 bits",
+    "c": "7 bits",
+    "d": "32 bits"
+   },
+   "answer": "c",
+   "explanation": "L'ASCII standard est un code sur 7 bits (128 caractères), souvent rangé dans un octet de 8 bits.",
+   "source": "RFC20"
+  },
+  {
+   "id": 1007,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Quel est le code décimal du caractère 'A' en ASCII ?",
+   "options": {
+    "a": "1",
+    "b": "41",
+    "c": "97",
+    "d": "65"
+   },
+   "answer": "d",
+   "explanation": "'A' vaut 65 (0x41) et 'a' vaut 97. En Python, ord('A') donne 65.",
+   "source": "PY3 ord()"
+  },
+  {
+   "id": 1008,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Sur 8 bits en complément à deux, quel intervalle d'entiers peut-on représenter ?",
+   "options": {
+    "a": "de −128 à 127",
+    "b": "de 0 à 255",
+    "c": "de −127 à 127",
+    "d": "de −256 à 255"
+   },
+   "answer": "a",
+   "explanation": "Avec n bits en complément à deux : de −2ⁿ⁻¹ à 2ⁿ⁻¹ − 1. Le type byte de Java (8 bits signés) va de −128 à 127.",
+   "source": "JLS21 §4.2.1"
+  },
+  {
+   "id": 1009,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "En Python, que renvoie l'expression 0.1 + 0.2 == 0.3 ?",
+   "options": {
+    "a": "True",
+    "b": "Une erreur",
+    "c": "None",
+    "d": "False"
+   },
+   "answer": "d",
+   "explanation": "0.1 et 0.2 n'ont pas de valeur binaire exacte en virgule flottante (IEEE 754) : la somme vaut 0.30000000000000004.",
+   "source": "PYFP1"
+  },
+  {
+   "id": 1010,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Combien d'octets contient 1 mébioctet (1 Mio) ?",
+   "options": {
+    "a": "1 000 000",
+    "b": "1024",
+    "c": "1 048 576",
+    "d": "1 000 024"
+   },
+   "answer": "c",
+   "explanation": "Le préfixe mébi (Mi) vaut 2²⁰ = 1 048 576 ; le préfixe méga (M) vaut 10⁶.",
+   "source": "NISTB1"
+  },
+  {
+   "id": 1011,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Combien de caractères différents code l'ASCII standard ?",
+   "options": {
+    "a": "256",
+    "b": "128",
+    "c": "64",
+    "d": "65 536"
+   },
+   "answer": "b",
+   "explanation": "Un code sur 7 bits donne 2⁷ = 128 caractères.",
+   "source": "RFC20"
+  },
+  {
+   "id": 1012,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Quelle est la plus grande valeur d'un octet non signé ?",
+   "options": {
+    "a": "255",
+    "b": "256",
+    "c": "127",
+    "d": "128"
+   },
+   "answer": "a",
+   "explanation": "Huit bits à 1 : 11111111 = 2⁸ − 1 = 255. En Python, int('11111111', 2) donne 255.",
+   "source": "PY3 int()"
+  },
+  {
+   "id": 1013,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "Que vaut le nombre octal 17 en décimal ?",
+   "options": {
+    "a": "17",
+    "b": "15",
+    "c": "7",
+    "d": "23"
+   },
+   "answer": "b",
+   "explanation": "1×8 + 7 = 15. En Python, int('17', 8) donne 15.",
+   "source": "PY3 int()"
+  },
+  {
+   "id": 1014,
+   "topic": "Informatique générale",
+   "lang": "fr",
+   "question": "En Python, que renvoie bin(5) ?",
+   "options": {
+    "a": "'0b101'",
+    "b": "'0b110'",
+    "c": "'101b'",
+    "d": "5"
+   },
+   "answer": "a",
+   "explanation": "bin() écrit un entier en binaire, préfixé par 0b : 5 = 4 + 1 = 101.",
+   "source": "PY3 bin()"
+  },
+  {
+   "id": 1015,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle commande affiche le chemin du répertoire courant ?",
+   "options": {
+    "a": "ls",
+    "b": "cd",
+    "c": "pwd",
+    "d": "whoami"
+   },
+   "answer": "c",
+   "explanation": "pwd (print working directory) affiche le chemin absolu du répertoire courant.",
+   "source": "MAN1 pwd(1)"
+  },
+  {
+   "id": 1016,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Que fait la commande ls -a ?",
+   "options": {
+    "a": "Elle trie par taille",
+    "b": "Elle n'affiche que les droits",
+    "c": "Elle supprime les fichiers listés",
+    "d": "Elle affiche aussi les fichiers cachés (qui commencent par .)"
+   },
+   "answer": "d",
+   "explanation": "L'option -a (--all) n'ignore pas les entrées qui commencent par un point.",
+   "source": "MAN1 ls(1)"
+  },
+  {
+   "id": 1017,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quels droits donne chmod 755 fichier ?",
+   "options": {
+    "a": "rwxr-xr-x",
+    "b": "rw-r--r--",
+    "c": "rwxrwxrwx",
+    "d": "r-xr-xr-x"
+   },
+   "answer": "a",
+   "explanation": "En octal : 7 = rwx (4+2+1) pour le propriétaire, 5 = r-x (4+1) pour le groupe et pour les autres.",
+   "source": "MAN1 chmod(1)"
+  },
+  {
+   "id": 1018,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle option rend grep insensible à la casse ?",
+   "options": {
+    "a": "-v",
+    "b": "-i",
+    "c": "-r",
+    "d": "-c"
+   },
+   "answer": "b",
+   "explanation": "-i ignore la casse ; -v inverse la sélection, -r cherche récursivement, -c compte les lignes.",
+   "source": "MAN1 grep(1)"
+  },
+  {
+   "id": 1019,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quel signal envoie la commande kill -9 ?",
+   "options": {
+    "a": "SIGTERM",
+    "b": "SIGINT",
+    "c": "SIGHUP",
+    "d": "SIGKILL"
+   },
+   "answer": "d",
+   "explanation": "Le signal 9 est SIGKILL : il ne peut être ni intercepté, ni bloqué, ni ignoré.",
+   "source": "MAN1 signal(7)"
+  },
+  {
+   "id": 1020,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quel descripteur de fichier correspond à la sortie d'erreur standard (stderr) ?",
+   "options": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "3"
+   },
+   "answer": "c",
+   "explanation": "0 = entrée standard, 1 = sortie standard, 2 = sortie d'erreur.",
+   "source": "MAN1 stdin(3)"
+  },
+  {
+   "id": 1021,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Après un appel réussi à fork(), quelle valeur reçoit le processus enfant ?",
+   "options": {
+    "a": "Le PID du parent",
+    "b": "Le PID de l'enfant",
+    "c": "−1",
+    "d": "0"
+   },
+   "answer": "d",
+   "explanation": "fork() renvoie 0 dans l'enfant et le PID de l'enfant dans le parent ; −1 en cas d'échec.",
+   "source": "MAN1 fork(2)"
+  },
+  {
+   "id": 1022,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Que fait mkdir -p a/b/c ?",
+   "options": {
+    "a": "Crée a/b/c et les répertoires parents manquants",
+    "b": "Supprime a/b/c",
+    "c": "Affiche le contenu de a/b/c",
+    "d": "Échoue toujours si a n'existe pas"
+   },
+   "answer": "a",
+   "explanation": "L'option -p (--parents) crée les répertoires parents au besoin, sans erreur s'ils existent.",
+   "source": "MAN1 mkdir(1)"
+  },
+  {
+   "id": 1023,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quel fichier contient la liste des comptes utilisateurs sous Linux ?",
+   "options": {
+    "a": "/etc/hosts",
+    "b": "/etc/passwd",
+    "c": "/var/log/users",
+    "d": "/home/users"
+   },
+   "answer": "b",
+   "explanation": "/etc/passwd contient une ligne par compte (nom, UID, GID, répertoire personnel, shell).",
+   "source": "MAN1 passwd(5)"
+  },
+  {
+   "id": 1024,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle commande change le propriétaire d'un fichier ?",
+   "options": {
+    "a": "chmod",
+    "b": "chgrp",
+    "c": "chown",
+    "d": "passwd"
+   },
+   "answer": "c",
+   "explanation": "chown change le propriétaire (et le groupe) ; chmod change les droits ; chgrp ne change que le groupe.",
+   "source": "MAN1 chown(1)"
+  },
+  {
+   "id": 1025,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle commande affiche les processus en cours ?",
+   "options": {
+    "a": "df",
+    "b": "cat",
+    "c": "ps",
+    "d": "mount"
+   },
+   "answer": "c",
+   "explanation": "ps affiche un instantané des processus ; df affiche l'espace disque.",
+   "source": "MAN1 ps(1)"
+  },
+  {
+   "id": 1026,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Que fait la redirection commande >> fichier ?",
+   "options": {
+    "a": "Elle ajoute la sortie à la fin du fichier",
+    "b": "Elle écrase le fichier",
+    "c": "Elle lit le fichier comme entrée",
+    "d": "Elle redirige seulement les erreurs"
+   },
+   "answer": "a",
+   "explanation": ">> ouvre le fichier en ajout (append) ; > l'écrase ; < le lit en entrée.",
+   "source": "POSIX1 §2.7.2"
+  },
+  {
+   "id": 1027,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle commande affiche les dernières lignes d'un fichier ?",
+   "options": {
+    "a": "head",
+    "b": "tail",
+    "c": "less",
+    "d": "wc"
+   },
+   "answer": "b",
+   "explanation": "tail affiche la fin d'un fichier (10 lignes par défaut) ; head en affiche le début.",
+   "source": "MAN1 tail(1)"
+  },
+  {
+   "id": 1028,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Que fait la commande cd .. ?",
+   "options": {
+    "a": "Elle va au répertoire personnel",
+    "b": "Elle reste dans le même répertoire",
+    "c": "Elle va à la racine /",
+    "d": "Elle remonte au répertoire parent"
+   },
+   "answer": "d",
+   "explanation": "« .. » désigne le répertoire parent ; « . » le répertoire courant.",
+   "source": "MAN1 path_resolution(7)"
+  },
+  {
+   "id": 1029,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Que fait le symbole | dans ls | grep txt ?",
+   "options": {
+    "a": "Il lance les deux commandes l'une après l'autre sans lien",
+    "b": "Il écrit la sortie dans un fichier txt",
+    "c": "Il envoie la sortie de ls en entrée de grep",
+    "d": "Il lance grep seulement si ls échoue"
+   },
+   "answer": "c",
+   "explanation": "C'est un tube (pipeline) : la sortie standard de la 1re commande devient l'entrée de la 2e.",
+   "source": "POSIX1 §2.9.2"
+  },
+  {
+   "id": 1030,
+   "topic": "Systèmes & Linux",
+   "lang": "fr",
+   "question": "Quelle commande copie un fichier ?",
+   "options": {
+    "a": "mv",
+    "b": "cp",
+    "c": "cat",
+    "d": "ln"
+   },
+   "answer": "b",
+   "explanation": "cp copie ; mv déplace ou renomme ; ln crée un lien.",
+   "source": "MAN1 cp(1)"
+  },
+  {
+   "id": 1031,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Combien de couches compte le modèle OSI ?",
+   "options": {
+    "a": "4",
+    "b": "5",
+    "c": "9",
+    "d": "7"
+   },
+   "answer": "d",
+   "explanation": "Physique, liaison de données, réseau, transport, session, présentation, application.",
+   "source": "X200"
+  },
+  {
+   "id": 1032,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quelle couche du modèle OSI assure le routage entre réseaux ?",
+   "options": {
+    "a": "Réseau (couche 3)",
+    "b": "Liaison de données (couche 2)",
+    "c": "Transport (couche 4)",
+    "d": "Session (couche 5)"
+   },
+   "answer": "a",
+   "explanation": "La couche réseau (3) achemine les paquets d'un réseau à l'autre ; c'est la couche d'IP.",
+   "source": "X200"
+  },
+  {
+   "id": 1033,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quelle est la taille d'une adresse IPv4 ?",
+   "options": {
+    "a": "16 bits",
+    "b": "64 bits",
+    "c": "128 bits",
+    "d": "32 bits"
+   },
+   "answer": "d",
+   "explanation": "Une adresse IPv4 a une longueur fixe de quatre octets, soit 32 bits.",
+   "source": "RFC791 §2.3"
+  },
+  {
+   "id": 1034,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quelle est la taille d'une adresse IPv6 ?",
+   "options": {
+    "a": "32 bits",
+    "b": "64 bits",
+    "c": "128 bits",
+    "d": "256 bits"
+   },
+   "answer": "c",
+   "explanation": "IPv6 fait passer la taille des adresses de 32 à 128 bits.",
+   "source": "RFC8200 §1"
+  },
+  {
+   "id": 1035,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Laquelle de ces adresses est une adresse privée ?",
+   "options": {
+    "a": "172.20.5.1",
+    "b": "8.8.8.8",
+    "c": "172.32.1.1",
+    "d": "192.169.1.1"
+   },
+   "answer": "a",
+   "explanation": "Plages privées : 10.0.0.0/8, 172.16.0.0/12 (172.16 à 172.31) et 192.168.0.0/16.",
+   "source": "RFC1918 §3"
+  },
+  {
+   "id": 1036,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel masque correspond au préfixe /24 ?",
+   "options": {
+    "a": "255.0.0.0",
+    "b": "255.255.255.0",
+    "c": "255.255.0.0",
+    "d": "255.255.255.255"
+   },
+   "answer": "b",
+   "explanation": "/24 = 24 bits à 1 : 11111111.11111111.11111111.00000000 = 255.255.255.0.",
+   "source": "RFC4632"
+  },
+  {
+   "id": 1037,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Combien d'adresses contient un bloc /26 ?",
+   "options": {
+    "a": "26",
+    "b": "32",
+    "c": "64",
+    "d": "128"
+   },
+   "answer": "c",
+   "explanation": "32 − 26 = 6 bits pour la partie hôte : 2⁶ = 64 adresses.",
+   "source": "RFC4632"
+  },
+  {
+   "id": 1038,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel protocole de transport fonctionne sans connexion et ne garantit pas la livraison ?",
+   "options": {
+    "a": "UDP",
+    "b": "TCP",
+    "c": "HTTP",
+    "d": "ARP"
+   },
+   "answer": "a",
+   "explanation": "UDP envoie des datagrammes sans connexion ; la livraison et l'absence de doublons ne sont pas garanties.",
+   "source": "RFC768"
+  },
+  {
+   "id": 1039,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Dans quel ordre circulent les segments à l'ouverture d'une connexion TCP ?",
+   "options": {
+    "a": "ACK, SYN, FIN",
+    "b": "SYN, SYN-ACK, ACK",
+    "c": "SYN, ACK, FIN",
+    "d": "FIN, ACK, SYN"
+   },
+   "answer": "b",
+   "explanation": "C'est la poignée de main en trois temps (three-way handshake).",
+   "source": "RFC9293 §3.5"
+  },
+  {
+   "id": 1040,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel est le port par défaut de HTTPS ?",
+   "options": {
+    "a": "21",
+    "b": "80",
+    "c": "8080",
+    "d": "443"
+   },
+   "answer": "d",
+   "explanation": "HTTPS utilise le port 443 ; HTTP le port 80 ; FTP le port 21.",
+   "source": "IANA1"
+  },
+  {
+   "id": 1041,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel service utilise le port 22 ?",
+   "options": {
+    "a": "FTP",
+    "b": "Telnet",
+    "c": "SSH",
+    "d": "SMTP"
+   },
+   "answer": "c",
+   "explanation": "22 = SSH ; 21 = FTP ; 23 = Telnet ; 25 = SMTP.",
+   "source": "IANA1"
+  },
+  {
+   "id": 1042,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel est le rôle du DNS ?",
+   "options": {
+    "a": "Attribuer automatiquement des adresses IP",
+    "b": "Traduire les noms de domaine en adresses IP",
+    "c": "Chiffrer les échanges",
+    "d": "Trouver l'adresse MAC d'une machine"
+   },
+   "answer": "b",
+   "explanation": "Le DNS est un annuaire distribué qui associe les noms (ex. www.exemple.ma) aux adresses.",
+   "source": "RFC1034"
+  },
+  {
+   "id": 1043,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel protocole attribue automatiquement une adresse IP à un poste ?",
+   "options": {
+    "a": "DHCP",
+    "b": "DNS",
+    "c": "ARP",
+    "d": "ICMP"
+   },
+   "answer": "a",
+   "explanation": "DHCP fournit à un poste son adresse IP et ses paramètres réseau.",
+   "source": "RFC2131"
+  },
+  {
+   "id": 1044,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Quel protocole trouve l'adresse MAC qui correspond à une adresse IPv4 ?",
+   "options": {
+    "a": "DNS",
+    "b": "DHCP",
+    "c": "SNMP",
+    "d": "ARP"
+   },
+   "answer": "d",
+   "explanation": "ARP (Address Resolution Protocol) associe une adresse IP à une adresse matérielle sur le réseau local.",
+   "source": "RFC826"
+  },
+  {
+   "id": 1045,
+   "topic": "Réseaux",
+   "lang": "fr",
+   "question": "Que devient un paquet IPv4 dont le champ TTL atteint 0 ?",
+   "options": {
+    "a": "Il est renvoyé tel quel à l'émetteur",
+    "b": "Il est mis en attente",
+    "c": "Il est détruit",
+    "d": "Son TTL est remis à 255"
+   },
+   "answer": "c",
+   "explanation": "Si le TTL vaut zéro, le datagramme doit être détruit : cela évite qu'il tourne sans fin.",
+   "source": "RFC791 §3.1"
+  },
+  {
+   "id": 1046,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quel mot-clé supprime les doublons dans le résultat d'un SELECT ?",
+   "options": {
+    "a": "DISTINCT",
+    "b": "UNIQUE",
+    "c": "DIFFERENT",
+    "d": "ONLY"
+   },
+   "answer": "a",
+   "explanation": "SELECT DISTINCT ne garde qu'une ligne pour chaque groupe de lignes identiques.",
+   "source": "PG17 SELECT"
+  },
+  {
+   "id": 1047,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle clause filtre les groupes après un GROUP BY ?",
+   "options": {
+    "a": "WHERE",
+    "b": "HAVING",
+    "c": "ORDER BY",
+    "d": "LIMIT"
+   },
+   "answer": "b",
+   "explanation": "WHERE filtre les lignes avant le regroupement ; HAVING filtre les groupes après.",
+   "source": "PG17 SELECT"
+  },
+  {
+   "id": 1048,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Une table a 10 lignes, dont 3 avec NULL dans la colonne email. Que renvoie COUNT(email) ?",
+   "options": {
+    "a": "10",
+    "b": "3",
+    "c": "NULL",
+    "d": "7"
+   },
+   "answer": "d",
+   "explanation": "COUNT(colonne) ne compte que les valeurs non NULL ; COUNT(*) compte toutes les lignes (10).",
+   "source": "PG17 Fonctions d'agrégat"
+  },
+  {
+   "id": 1049,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Qu'impose une clé primaire (PRIMARY KEY) ?",
+   "options": {
+    "a": "Des valeurs uniques seulement",
+    "b": "Des valeurs non NULL seulement",
+    "c": "Des valeurs uniques et non NULL",
+    "d": "Un lien vers une autre table"
+   },
+   "answer": "c",
+   "explanation": "Une clé primaire exige des valeurs à la fois uniques et non NULL.",
+   "source": "PG17 Contraintes"
+  },
+  {
+   "id": 1050,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "À quoi sert une clé étrangère (FOREIGN KEY) ?",
+   "options": {
+    "a": "À accélérer les tris",
+    "b": "À garantir que la valeur existe dans la table référencée",
+    "c": "À chiffrer une colonne",
+    "d": "À interdire les doublons dans la table"
+   },
+   "answer": "b",
+   "explanation": "La clé étrangère assure l'intégrité référentielle entre deux tables.",
+   "source": "PG17 Contraintes"
+  },
+  {
+   "id": 1051,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Comment tester qu'une colonne vaut NULL ?",
+   "options": {
+    "a": "col = NULL",
+    "b": "col == NULL",
+    "c": "NULL(col)",
+    "d": "col IS NULL"
+   },
+   "answer": "d",
+   "explanation": "col = NULL donne NULL (inconnu), jamais vrai : il faut écrire IS NULL.",
+   "source": "PG17 Comparaisons"
+  },
+  {
+   "id": 1052,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle jointure garde toutes les lignes de la table de gauche, même sans correspondance ?",
+   "options": {
+    "a": "LEFT JOIN",
+    "b": "INNER JOIN",
+    "c": "CROSS JOIN",
+    "d": "SELF JOIN"
+   },
+   "answer": "a",
+   "explanation": "LEFT JOIN garde chaque ligne de gauche ; les colonnes de droite sans correspondance valent NULL.",
+   "source": "PG17 Jointures"
+  },
+  {
+   "id": 1053,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Dans LIKE, que représente le caractère % ?",
+   "options": {
+    "a": "Une suite de zéro, un ou plusieurs caractères",
+    "b": "Exactement un caractère",
+    "c": "Un chiffre",
+    "d": "La fin de la ligne"
+   },
+   "answer": "a",
+   "explanation": "% remplace n'importe quelle suite de caractères ; _ remplace exactement un caractère.",
+   "source": "PG17 LIKE"
+  },
+  {
+   "id": 1054,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Sans ASC ni DESC, dans quel ordre ORDER BY trie-t-il ?",
+   "options": {
+    "a": "Décroissant",
+    "b": "Croissant",
+    "c": "Aléatoire",
+    "d": "Ordre d'insertion"
+   },
+   "answer": "b",
+   "explanation": "ASC (croissant) est l'ordre par défaut.",
+   "source": "PG17 SELECT"
+  },
+  {
+   "id": 1055,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle commande supprime une table et sa structure ?",
+   "options": {
+    "a": "DELETE FROM t",
+    "b": "TRUNCATE t",
+    "c": "DROP TABLE t",
+    "d": "REMOVE t"
+   },
+   "answer": "c",
+   "explanation": "DROP TABLE supprime la table elle-même ; DELETE et TRUNCATE ne vident que les lignes.",
+   "source": "PG17 DROP TABLE"
+  },
+  {
+   "id": 1056,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Dans une transaction, que fait ROLLBACK ?",
+   "options": {
+    "a": "Il valide la transaction",
+    "b": "Il crée une sauvegarde de la base",
+    "c": "Il verrouille la table",
+    "d": "Il annule toutes les modifications de la transaction"
+   },
+   "answer": "d",
+   "explanation": "ROLLBACK annule la transaction ; COMMIT la valide.",
+   "source": "PG17 Transactions"
+  },
+  {
+   "id": 1057,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle propriété d'une transaction veut dire « tout ou rien » ?",
+   "options": {
+    "a": "L'atomicité",
+    "b": "La cohérence",
+    "c": "L'isolation",
+    "d": "La durabilité"
+   },
+   "answer": "a",
+   "explanation": "Une transaction atomique s'exécute entièrement ou pas du tout.",
+   "source": "PG17 Transactions"
+  },
+  {
+   "id": 1058,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle fonction SQL calcule la moyenne d'une colonne ?",
+   "options": {
+    "a": "MEAN",
+    "b": "AVG",
+    "c": "SUM",
+    "d": "MID"
+   },
+   "answer": "b",
+   "explanation": "AVG(col) donne la moyenne des valeurs non NULL ; SUM la somme ; COUNT le nombre.",
+   "source": "PG17 Fonctions d'agrégat"
+  },
+  {
+   "id": 1059,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle commande ajoute une nouvelle ligne dans une table ?",
+   "options": {
+    "a": "UPDATE",
+    "b": "ADD ROW",
+    "c": "INSERT INTO",
+    "d": "ALTER TABLE"
+   },
+   "answer": "c",
+   "explanation": "INSERT INTO t (col1, col2) VALUES (…) ; ALTER TABLE modifie la structure.",
+   "source": "PG17 INSERT"
+  },
+  {
+   "id": 1060,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Quelle commande modifie les valeurs de lignes existantes ?",
+   "options": {
+    "a": "INSERT",
+    "b": "ALTER",
+    "c": "MODIFY",
+    "d": "UPDATE"
+   },
+   "answer": "d",
+   "explanation": "UPDATE t SET col = valeur WHERE … ; sans WHERE, toutes les lignes sont modifiées.",
+   "source": "PG17 UPDATE"
+  },
+  {
+   "id": 1061,
+   "topic": "Bases de données & SQL",
+   "lang": "fr",
+   "question": "Combien de lignes renvoie au plus SELECT * FROM t LIMIT 5 ?",
+   "options": {
+    "a": "Toutes",
+    "b": "6",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "d",
+   "explanation": "LIMIT fixe le nombre maximal de lignes renvoyées.",
+   "source": "PG17 SELECT"
+  },
+  {
+   "id": 1062,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle condition faut-il pour appliquer une recherche dichotomique ?",
+   "options": {
+    "a": "Le tableau doit avoir une taille paire",
+    "b": "Le tableau ne doit pas avoir de doublons",
+    "c": "Le tableau doit être trié",
+    "d": "Il faut une liste chaînée"
+   },
+   "answer": "c",
+   "explanation": "La dichotomie compare à l'élément du milieu et élimine une moitié : elle exige un tableau trié.",
+   "source": "DADS1 binary search"
+  },
+  {
+   "id": 1063,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité d'une recherche dichotomique sur n éléments ?",
+   "options": {
+    "a": "O(1)",
+    "b": "O(log n)",
+    "c": "O(n)",
+    "d": "O(n²)"
+   },
+   "answer": "b",
+   "explanation": "On divise l'intervalle par 2 à chaque étape : environ log₂ n étapes.",
+   "source": "DADS1 binary search"
+  },
+  {
+   "id": 1064,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité d'une recherche séquentielle dans un tableau non trié, dans le pire cas ?",
+   "options": {
+    "a": "O(n)",
+    "b": "O(1)",
+    "c": "O(log n)",
+    "d": "O(n²)"
+   },
+   "answer": "a",
+   "explanation": "Dans le pire cas on parcourt les n éléments.",
+   "source": "DADS1 linear search"
+  },
+  {
+   "id": 1065,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité du tri à bulles dans le pire cas ?",
+   "options": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(2ⁿ)",
+    "d": "O(n²)"
+   },
+   "answer": "d",
+   "explanation": "Le tri à bulles compare les éléments voisins en plusieurs passages : O(n²) dans le pire cas.",
+   "source": "DADS1 bubble sort"
+  },
+  {
+   "id": 1066,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité du tri fusion ?",
+   "options": {
+    "a": "O(n)",
+    "b": "O(n²)",
+    "c": "O(n log n)",
+    "d": "O(log n)"
+   },
+   "answer": "c",
+   "explanation": "Le tri fusion coupe en deux, trie chaque moitié puis fusionne : O(n log n).",
+   "source": "DADS1 merge sort"
+  },
+  {
+   "id": 1067,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Selon quel principe fonctionne une pile (stack) ?",
+   "options": {
+    "a": "FIFO : premier entré, premier sorti",
+    "b": "LIFO : dernier entré, premier sorti",
+    "c": "Par priorité",
+    "d": "Au hasard"
+   },
+   "answer": "b",
+   "explanation": "Dans une pile, on retire toujours le dernier élément ajouté (empiler / dépiler).",
+   "source": "DADS1 stack"
+  },
+  {
+   "id": 1068,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Selon quel principe fonctionne une file (queue) ?",
+   "options": {
+    "a": "FIFO : premier entré, premier sorti",
+    "b": "LIFO : dernier entré, premier sorti",
+    "c": "Par priorité",
+    "d": "Au hasard"
+   },
+   "answer": "a",
+   "explanation": "Dans une file, on retire les éléments dans leur ordre d'arrivée.",
+   "source": "DADS1 queue"
+  },
+  {
+   "id": 1069,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Dans un arbre binaire, combien d'enfants peut avoir un nœud au maximum ?",
+   "options": {
+    "a": "2",
+    "b": "1",
+    "c": "3",
+    "d": "Pas de limite"
+   },
+   "answer": "a",
+   "explanation": "Chaque nœud d'un arbre binaire a au plus deux enfants : gauche et droit.",
+   "source": "DADS1 binary tree"
+  },
+  {
+   "id": 1070,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Que vaut s à la fin ?  s ← 0 ; pour i de 1 à 4 : s ← s + i",
+   "options": {
+    "a": "4",
+    "b": "6",
+    "c": "10",
+    "d": "15"
+   },
+   "answer": "c",
+   "explanation": "s = 1 + 2 + 3 + 4 = 10. En Python : sum(range(1, 5)) donne 10.",
+   "source": "PY3 sum()"
+  },
+  {
+   "id": 1071,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité du tri par insertion dans le pire cas ?",
+   "options": {
+    "a": "O(n)",
+    "b": "O(n log n)",
+    "c": "O(log n)",
+    "d": "O(n²)"
+   },
+   "answer": "d",
+   "explanation": "Chaque élément peut devoir être décalé au-delà de tous les précédents : O(n²).",
+   "source": "DADS1 insertion sort"
+  },
+  {
+   "id": 1072,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle est la complexité du tri rapide (quicksort) dans le pire cas ?",
+   "options": {
+    "a": "O(n log n)",
+    "b": "O(n²)",
+    "c": "O(n)",
+    "d": "O(log n)"
+   },
+   "answer": "b",
+   "explanation": "Θ(n²) dans le pire cas (pivot mal choisi), mais O(n log n) en général.",
+   "source": "DADS1 quicksort"
+  },
+  {
+   "id": 1073,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Dans une liste simplement chaînée, chaque élément contient :",
+   "options": {
+    "a": "Sa valeur et son indice",
+    "b": "Sa valeur et un lien vers l'élément suivant",
+    "c": "Un lien vers tous les autres éléments",
+    "d": "Seulement sa valeur"
+   },
+   "answer": "b",
+   "explanation": "Chaque maillon pointe vers le suivant ; on parcourt la liste depuis la tête.",
+   "source": "DADS1 linked list"
+  },
+  {
+   "id": 1074,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "Quelle structure place les clés dans un tableau grâce à une fonction de hachage ?",
+   "options": {
+    "a": "La table de hachage",
+    "b": "La pile",
+    "c": "L'arbre binaire",
+    "d": "La file"
+   },
+   "answer": "a",
+   "explanation": "Quand deux clés tombent sur la même case, on parle de collision.",
+   "source": "DADS1 hash table"
+  },
+  {
+   "id": 1075,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "f(n) : si n = 0 renvoyer 1, sinon renvoyer n × f(n − 1). Que vaut f(4) ?",
+   "options": {
+    "a": "10",
+    "b": "16",
+    "c": "24",
+    "d": "4"
+   },
+   "answer": "c",
+   "explanation": "C'est la factorielle : 4 × 3 × 2 × 1 = 24. En Python, math.factorial(4) donne 24.",
+   "source": "PYM1 factorial()"
+  },
+  {
+   "id": 1076,
+   "topic": "Algorithmique",
+   "lang": "fr",
+   "question": "x ← 5 ; y ← 3 ; x ← x + y ; y ← x − y ; x ← x − y. Que valent x et y à la fin ?",
+   "options": {
+    "a": "x = 5 et y = 3",
+    "b": "x = 8 et y = 5",
+    "c": "x = 3 et y = 3",
+    "d": "x = 3 et y = 5"
+   },
+   "answer": "d",
+   "explanation": "x = 8, puis y = 8 − 3 = 5, puis x = 8 − 5 = 3 : les deux valeurs sont échangées sans variable temporaire.",
+   "source": "PY4 §7.2"
+  },
+  {
+   "id": 1077,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Que vaut sizeof(char) en C ?",
+   "options": {
+    "a": "2",
+    "b": "4",
+    "c": "Cela dépend du compilateur",
+    "d": "1"
+   },
+   "answer": "d",
+   "explanation": "La norme fixe sizeof(char) à 1, quelle que soit la machine.",
+   "source": "C11 §6.5.3.4"
+  },
+  {
+   "id": 1078,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Quel est l'indice du premier élément d'un tableau en C ?",
+   "options": {
+    "a": "1",
+    "b": "0",
+    "c": "−1",
+    "d": "Au choix du programmeur"
+   },
+   "answer": "b",
+   "explanation": "t[i] équivaut à *(t + i) : le premier élément est t[0].",
+   "source": "C11 §6.5.2.1"
+  },
+  {
+   "id": 1079,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Comment se termine une chaîne de caractères en C ?",
+   "options": {
+    "a": "Par le caractère nul '\\0'",
+    "b": "Par '\\n'",
+    "c": "Par sa longueur stockée au début",
+    "d": "Par EOF"
+   },
+   "answer": "a",
+   "explanation": "Une chaîne est une suite de caractères terminée par le premier caractère nul.",
+   "source": "C11 §7.1.1"
+  },
+  {
+   "id": 1080,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "En C, que vaut l'expression 7 / 2 (deux entiers) ?",
+   "options": {
+    "a": "3.5",
+    "b": "4",
+    "c": "3",
+    "d": "1"
+   },
+   "answer": "c",
+   "explanation": "La division de deux entiers donne un entier : la partie fractionnaire est supprimée.",
+   "source": "C11 §6.5.5"
+  },
+  {
+   "id": 1081,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "En C (depuis C99), que vaut −7 / 2 ?",
+   "options": {
+    "a": "−4",
+    "b": "−3.5",
+    "c": "3",
+    "d": "−3"
+   },
+   "answer": "d",
+   "explanation": "La division entière tronque vers zéro : −3,5 devient −3.",
+   "source": "C11 §6.5.5"
+  },
+  {
+   "id": 1082,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Que vaut 7 % 3 en C ?",
+   "options": {
+    "a": "1",
+    "b": "2",
+    "c": "0",
+    "d": "3"
+   },
+   "answer": "a",
+   "explanation": "% donne le reste de la division entière : 7 = 2×3 + 1.",
+   "source": "C11 §6.5.5"
+  },
+  {
+   "id": 1083,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Quel spécificateur de printf affiche un int ?",
+   "options": {
+    "a": "%f",
+    "b": "%s",
+    "c": "%d",
+    "d": "%c"
+   },
+   "answer": "c",
+   "explanation": "%d (ou %i) pour un int ; %f pour un double ; %s pour une chaîne ; %c pour un caractère.",
+   "source": "C11 §7.21.6.1"
+  },
+  {
+   "id": 1084,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Que donne &x quand x est une variable ?",
+   "options": {
+    "a": "La valeur pointée par x",
+    "b": "L'adresse de x",
+    "c": "Un ET logique",
+    "d": "Une copie de x"
+   },
+   "answer": "b",
+   "explanation": "L'opérateur unaire & renvoie l'adresse de son opérande.",
+   "source": "C11 §6.5.3.2"
+  },
+  {
+   "id": 1085,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Quelle fonction libère une zone mémoire allouée par malloc ?",
+   "options": {
+    "a": "delete",
+    "b": "release",
+    "c": "dealloc",
+    "d": "free"
+   },
+   "answer": "d",
+   "explanation": "free() libère la mémoire obtenue par malloc, calloc ou realloc.",
+   "source": "C11 §7.22.3.3"
+  },
+  {
+   "id": 1086,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Que renvoie strlen(\"maroc\") ?",
+   "options": {
+    "a": "6",
+    "b": "4",
+    "c": "5",
+    "d": "0"
+   },
+   "answer": "c",
+   "explanation": "strlen compte les caractères avant le '\\0' final, sans le compter.",
+   "source": "C11 §7.24.6.3"
+  },
+  {
+   "id": 1087,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Dans quel en-tête est déclarée la fonction printf ?",
+   "options": {
+    "a": "<stdlib.h>",
+    "b": "<stdio.h>",
+    "c": "<string.h>",
+    "d": "<math.h>"
+   },
+   "answer": "b",
+   "explanation": "Les entrées/sorties (printf, scanf, fopen…) sont dans <stdio.h>.",
+   "source": "C11 §7.21"
+  },
+  {
+   "id": 1088,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "En C, que vaut l'expression 1 + 2 * 3 ?",
+   "options": {
+    "a": "7",
+    "b": "9",
+    "c": "6",
+    "d": "5"
+   },
+   "answer": "a",
+   "explanation": "* est prioritaire sur + : 1 + (2 × 3) = 7.",
+   "source": "C11 §6.5.5"
+  },
+  {
+   "id": 1089,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Après int x = 5; x += 3; que vaut x ?",
+   "options": {
+    "a": "3",
+    "b": "5",
+    "c": "8",
+    "d": "53"
+   },
+   "answer": "c",
+   "explanation": "x += 3 équivaut à x = x + 3.",
+   "source": "C11 §6.5.16.2"
+  },
+  {
+   "id": 1090,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Quelle boucle exécute son corps au moins une fois ?",
+   "options": {
+    "a": "while",
+    "b": "for",
+    "c": "Aucune",
+    "d": "do … while"
+   },
+   "answer": "d",
+   "explanation": "Dans do … while, la condition est testée après le corps.",
+   "source": "C11 §6.8.5.2"
+  },
+  {
+   "id": 1091,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "Comment déclarer p, un pointeur sur un int ?",
+   "options": {
+    "a": "int &p;",
+    "b": "int *p;",
+    "c": "pointer int p;",
+    "d": "int p*;"
+   },
+   "answer": "b",
+   "explanation": "L'étoile dans la déclaration fait de p un pointeur ; *p désigne ensuite l'entier pointé.",
+   "source": "C11 §6.7.6.1"
+  },
+  {
+   "id": 1092,
+   "topic": "Langage C",
+   "lang": "fr",
+   "question": "En C, quelle valeur donne l'expression (5 > 3) ?",
+   "options": {
+    "a": "1",
+    "b": "0",
+    "c": "true",
+    "d": "5"
+   },
+   "answer": "a",
+   "explanation": "Les opérateurs de comparaison donnent un int : 1 si c'est vrai, 0 sinon.",
+   "source": "C11 §6.5.8"
+  },
+  {
+   "id": 1093,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quelle est la taille du type int en Java ?",
+   "options": {
+    "a": "16 bits",
+    "b": "64 bits",
+    "c": "32 bits",
+    "d": "Cela dépend de la machine"
+   },
+   "answer": "c",
+   "explanation": "En Java, int est toujours un entier signé de 32 bits (de −2 147 483 648 à 2 147 483 647).",
+   "source": "JLS21 §4.2.1"
+  },
+  {
+   "id": 1094,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quel mot-clé permet à une classe d'hériter d'une autre classe ?",
+   "options": {
+    "a": "implements",
+    "b": "inherits",
+    "c": "super",
+    "d": "extends"
+   },
+   "answer": "d",
+   "explanation": "class B extends A : A est la superclasse directe de B.",
+   "source": "JLS21 §8.1.4"
+  },
+  {
+   "id": 1095,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "De combien de classes une classe Java peut-elle hériter directement ?",
+   "options": {
+    "a": "Aucune",
+    "b": "Une seule",
+    "c": "Deux",
+    "d": "Autant qu'on veut"
+   },
+   "answer": "b",
+   "explanation": "Une classe a une seule superclasse directe ; elle peut en revanche implémenter plusieurs interfaces.",
+   "source": "JLS21 §8.1.4"
+  },
+  {
+   "id": 1096,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quel mot-clé utilise une classe pour réaliser une interface ?",
+   "options": {
+    "a": "implements",
+    "b": "extends",
+    "c": "uses",
+    "d": "interface"
+   },
+   "answer": "a",
+   "explanation": "class C implements I1, I2 : une classe peut implémenter plusieurs interfaces.",
+   "source": "JLS21 §8.1.5"
+  },
+  {
+   "id": 1097,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Peut-on créer un objet avec new à partir d'une classe abstract ?",
+   "options": {
+    "a": "Oui, toujours",
+    "b": "Oui, si elle a un constructeur",
+    "c": "Oui, dans le même package",
+    "d": "Non"
+   },
+   "answer": "d",
+   "explanation": "Une classe abstraite ne peut pas être instanciée ; on instancie une de ses sous-classes concrètes.",
+   "source": "JLS21 §8.1.1.1"
+  },
+  {
+   "id": 1098,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Que signifie le mot-clé final devant une classe ?",
+   "options": {
+    "a": "Tous ses attributs sont constants",
+    "b": "Elle ne peut pas avoir de sous-classes",
+    "c": "Elle ne peut pas être instanciée",
+    "d": "Elle est publique"
+   },
+   "answer": "b",
+   "explanation": "Une classe final ne peut pas être étendue (exemple : java.lang.String).",
+   "source": "JLS21 §8.1.1.2"
+  },
+  {
+   "id": 1099,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quelle est la valeur par défaut d'un attribut de type int non initialisé ?",
+   "options": {
+    "a": "0",
+    "b": "null",
+    "c": "−1",
+    "d": "Une valeur aléatoire"
+   },
+   "answer": "a",
+   "explanation": "Les attributs numériques valent 0 par défaut, les boolean false et les références null.",
+   "source": "JLS21 §4.12.5"
+  },
+  {
+   "id": 1100,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quelle est la valeur par défaut d'un attribut de type String non initialisé ?",
+   "options": {
+    "a": "\"\" (chaîne vide)",
+    "b": "0",
+    "c": "null",
+    "d": "\"null\""
+   },
+   "answer": "c",
+   "explanation": "String est un type référence : sa valeur par défaut est null.",
+   "source": "JLS21 §4.12.5"
+  },
+  {
+   "id": 1101,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Comment comparer le contenu de deux objets String ?",
+   "options": {
+    "a": "s1 == s2",
+    "b": "s1 = s2",
+    "c": "s1.equals(s2)",
+    "d": "s1.compare(s2)"
+   },
+   "answer": "c",
+   "explanation": "equals() compare les caractères ; == compare les références (le même objet ou non).",
+   "source": "JDK21 String.equals"
+  },
+  {
+   "id": 1102,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Comment sont les objets String en Java ?",
+   "options": {
+    "a": "Modifiables avec setCharAt()",
+    "b": "Immuables : leur valeur ne change pas après création",
+    "c": "Modifiables avec l'opérateur []",
+    "d": "Toujours vides au départ"
+   },
+   "answer": "b",
+   "explanation": "« Strings are constant » : pour construire une chaîne pas à pas on utilise StringBuilder.",
+   "source": "JDK21 String"
+  },
+  {
+   "id": 1103,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Où est accessible un membre déclaré private ?",
+   "options": {
+    "a": "Seulement à l'intérieur de sa classe",
+    "b": "Dans tout le package",
+    "c": "Partout",
+    "d": "Dans les sous-classes uniquement"
+   },
+   "answer": "a",
+   "explanation": "private limite l'accès au corps de la classe (de premier niveau) qui le déclare : c'est l'encapsulation.",
+   "source": "JLS21 §6.6.1"
+  },
+  {
+   "id": 1104,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Comment obtenir la taille d'un tableau t en Java ?",
+   "options": {
+    "a": "t.size()",
+    "b": "t.length()",
+    "c": "sizeof(t)",
+    "d": "t.length"
+   },
+   "answer": "d",
+   "explanation": "length est un champ final de tout tableau ; size() sert aux collections, length() aux String.",
+   "source": "JLS21 §10.7"
+  },
+  {
+   "id": 1105,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Deux méthodes d'une même classe ont le même nom mais des paramètres différents. C'est :",
+   "options": {
+    "a": "La surcharge (overloading)",
+    "b": "La redéfinition (overriding)",
+    "c": "L'encapsulation",
+    "d": "L'héritage multiple"
+   },
+   "answer": "a",
+   "explanation": "La surcharge : même nom, signatures différentes. La redéfinition : une sous-classe remplace une méthode héritée.",
+   "source": "JLS21 §8.4.9"
+  },
+  {
+   "id": 1106,
+   "topic": "Java & POO",
+   "lang": "fr",
+   "question": "Quelle est la signature classique de la méthode d'entrée d'un programme Java ?",
+   "options": {
+    "a": "public void main()",
+    "b": "static int main(String args)",
+    "c": "void start(String[] args)",
+    "d": "public static void main(String[] args)"
+   },
+   "answer": "d",
+   "explanation": "La JVM lance le programme en appelant la méthode main de la classe indiquée.",
+   "source": "JLS21 §12.1.4"
+  },
+  {
+   "id": 1107,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que renvoie len([3, 1, 4]) ?",
+   "options": {
+    "a": "4",
+    "b": "3",
+    "c": "8",
+    "d": "[3, 1, 4]"
+   },
+   "answer": "b",
+   "explanation": "len() renvoie le nombre d'éléments.",
+   "source": "PY3 len()"
+  },
+  {
+   "id": 1108,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que contient list(range(5)) ?",
+   "options": {
+    "a": "[1, 2, 3, 4, 5]",
+    "b": "[0, 1, 2, 3, 4, 5]",
+    "c": "[0, 1, 2, 3, 4]",
+    "d": "[5]"
+   },
+   "answer": "c",
+   "explanation": "range(5) va de 0 à 4 : la borne de fin est exclue.",
+   "source": "PY2 range"
+  },
+  {
+   "id": 1109,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que vaut 7 // 2 en Python ?",
+   "options": {
+    "a": "3.5",
+    "b": "4",
+    "c": "1",
+    "d": "3"
+   },
+   "answer": "d",
+   "explanation": "// est la division entière (arrondie vers le bas).",
+   "source": "PY4 §6.7"
+  },
+  {
+   "id": 1110,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que vaut -7 // 2 en Python ?",
+   "options": {
+    "a": "-3",
+    "b": "-4",
+    "c": "-3.5",
+    "d": "3"
+   },
+   "answer": "b",
+   "explanation": "// arrondit vers le bas (−3,5 → −4). C'est différent du C, qui tronque vers zéro (−3).",
+   "source": "PY4 §6.7"
+  },
+  {
+   "id": 1111,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que renvoie 6 / 3 en Python 3 ?",
+   "options": {
+    "a": "2.0",
+    "b": "2",
+    "c": "'2'",
+    "d": "Une erreur"
+   },
+   "answer": "a",
+   "explanation": "L'opérateur / donne toujours un float, même entre deux entiers.",
+   "source": "PY4 §6.7"
+  },
+  {
+   "id": 1112,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que vaut 2 ** 3 ?",
+   "options": {
+    "a": "6",
+    "b": "9",
+    "c": "8",
+    "d": "23"
+   },
+   "answer": "c",
+   "explanation": "** est l'opérateur puissance : 2³ = 8.",
+   "source": "PY4 §6.5"
+  },
+  {
+   "id": 1113,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que vaut 'ab' * 3 ?",
+   "options": {
+    "a": "'ab3'",
+    "b": "'aaabbb'",
+    "c": "'ababab'",
+    "d": "Une erreur"
+   },
+   "answer": "c",
+   "explanation": "s * n répète la séquence n fois.",
+   "source": "PY2 Opérations sur les séquences"
+  },
+  {
+   "id": 1114,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Avec t = [10, 20, 30], que vaut t[-1] ?",
+   "options": {
+    "a": "10",
+    "b": "20",
+    "c": "Une erreur",
+    "d": "30"
+   },
+   "answer": "d",
+   "explanation": "Un indice négatif part de la fin : t[-1] est le dernier élément.",
+   "source": "PY2 Opérations sur les séquences"
+  },
+  {
+   "id": 1115,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que vaut 'python'[1:3] ?",
+   "options": {
+    "a": "'py'",
+    "b": "'yt'",
+    "c": "'yth'",
+    "d": "'pyt'"
+   },
+   "answer": "b",
+   "explanation": "La tranche s[i:j] va de l'indice i inclus à j exclu : indices 1 et 2.",
+   "source": "PY2 Opérations sur les séquences"
+  },
+  {
+   "id": 1116,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Que renvoie bool([]) ?",
+   "options": {
+    "a": "False",
+    "b": "True",
+    "c": "None",
+    "d": "Une erreur"
+   },
+   "answer": "a",
+   "explanation": "Les séquences et collections vides sont considérées comme fausses.",
+   "source": "PY2 Valeur de vérité"
+  },
+  {
+   "id": 1117,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Lequel de ces types est immuable ?",
+   "options": {
+    "a": "list",
+    "b": "dict",
+    "c": "set",
+    "d": "tuple"
+   },
+   "answer": "d",
+   "explanation": "Les tuples sont des séquences immuables ; list, dict et set sont modifiables.",
+   "source": "PY2 Tuples"
+  },
+  {
+   "id": 1118,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Quelle structure associe des clés à des valeurs ?",
+   "options": {
+    "a": "list",
+    "b": "tuple",
+    "c": "dict",
+    "d": "str"
+   },
+   "answer": "c",
+   "explanation": "Un dictionnaire (dict) associe chaque clé (hachable) à une valeur.",
+   "source": "PY2 Mapping types"
+  },
+  {
+   "id": 1119,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Quel mot-clé sert à définir une fonction ?",
+   "options": {
+    "a": "function",
+    "b": "def",
+    "c": "fun",
+    "d": "define"
+   },
+   "answer": "b",
+   "explanation": "def nom(paramètres): suivi d'un bloc indenté.",
+   "source": "PY4 §8.7"
+  },
+  {
+   "id": 1120,
+   "topic": "Python",
+   "lang": "fr",
+   "question": "Comment sont délimités les blocs de code en Python ?",
+   "options": {
+    "a": "Par l'indentation",
+    "b": "Par des accolades { }",
+    "c": "Par begin / end",
+    "d": "Par des points-virgules"
+   },
+   "answer": "a",
+   "explanation": "L'indentation en début de ligne définit le regroupement des instructions.",
+   "source": "PY4 §2.1.7"
+  },
+  {
+   "id": 1121,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quelle balise HTML crée un lien hypertexte ?",
+   "options": {
+    "a": "<link>",
+    "b": "<href>",
+    "c": "<url>",
+    "d": "<a>"
+   },
+   "answer": "d",
+   "explanation": "<a href=\"…\"> crée un lien ; <link> relie le document à une ressource (ex. une feuille CSS).",
+   "source": "WHATWG1 §4.5.1"
+  },
+  {
+   "id": 1122,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "À quoi sert l'attribut alt de la balise <img> ?",
+   "options": {
+    "a": "À définir la taille de l'image",
+    "b": "À ajouter une bordure",
+    "c": "À donner un texte de remplacement à l'image",
+    "d": "À ouvrir l'image dans un nouvel onglet"
+   },
+   "answer": "c",
+   "explanation": "alt donne l'équivalent textuel de l'image, lu par les lecteurs d'écran ou affiché si l'image manque.",
+   "source": "WHATWG1 §4.8.3"
+  },
+  {
+   "id": 1123,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quelle déclaration se place au début d'un document HTML5 ?",
+   "options": {
+    "a": "<!DOCTYPE html>",
+    "b": "<html5>",
+    "c": "<?xml version=\"1.0\"?>",
+    "d": "<!HTML5>"
+   },
+   "answer": "a",
+   "explanation": "<!DOCTYPE html> (insensible à la casse) est le doctype de HTML.",
+   "source": "WHATWG1 §13.1.1"
+  },
+  {
+   "id": 1124,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quelle balise est le titre de section de plus haut niveau ?",
+   "options": {
+    "a": "<h6>",
+    "b": "<h1>",
+    "c": "<head>",
+    "d": "<header>"
+   },
+   "answer": "b",
+   "explanation": "De <h1> (rang le plus élevé) à <h6> (le plus bas).",
+   "source": "WHATWG1 §4.3.6"
+  },
+  {
+   "id": 1125,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quelle propriété CSS change la couleur du texte ?",
+   "options": {
+    "a": "font-color",
+    "b": "text-color",
+    "c": "color",
+    "d": "background-color"
+   },
+   "answer": "c",
+   "explanation": "color définit la couleur du texte ; background-color celle du fond.",
+   "source": "MDN1 color"
+  },
+  {
+   "id": 1126,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quels éléments cible le sélecteur CSS .menu ?",
+   "options": {
+    "a": "L'élément avec id=\"menu\"",
+    "b": "Les éléments avec class=\"menu\"",
+    "c": "Les balises <menu>",
+    "d": "Les liens du menu"
+   },
+   "answer": "b",
+   "explanation": ".menu = classe ; #menu = identifiant ; menu = nom de balise.",
+   "source": "MDN1 Sélecteurs"
+  },
+  {
+   "id": 1127,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Dans le modèle de boîte CSS, quelle zone se trouve entre le contenu et la bordure ?",
+   "options": {
+    "a": "margin",
+    "b": "outline",
+    "c": "gap",
+    "d": "padding"
+   },
+   "answer": "d",
+   "explanation": "De l'intérieur vers l'extérieur : contenu, padding, border, margin.",
+   "source": "MDN1 Modèle de boîte"
+  },
+  {
+   "id": 1128,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "En JavaScript, que renvoie typeof null ?",
+   "options": {
+    "a": "\"object\"",
+    "b": "\"null\"",
+    "c": "\"undefined\"",
+    "d": "\"number\""
+   },
+   "answer": "a",
+   "explanation": "C'est un cas historique du langage, fixé par la spécification.",
+   "source": "ECMA262 §13.5.3"
+  },
+  {
+   "id": 1129,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "En JavaScript, que vaut \"5\" === 5 ?",
+   "options": {
+    "a": "false",
+    "b": "true",
+    "c": "\"5\"",
+    "d": "Une erreur"
+   },
+   "answer": "a",
+   "explanation": "=== compare sans conversion : une chaîne n'est jamais strictement égale à un nombre. (\"5\" == 5 vaut true.)",
+   "source": "ECMA262 §7.2.16"
+  },
+  {
+   "id": 1130,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quelle déclaration JavaScript a une portée de bloc ?",
+   "options": {
+    "a": "var",
+    "b": "let",
+    "c": "function",
+    "d": "Aucune"
+   },
+   "answer": "b",
+   "explanation": "let (et const) sont limités au bloc { } ; var est limité à la fonction.",
+   "source": "ECMA262 §14.3.1"
+  },
+  {
+   "id": 1131,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Quel code de statut HTTP signifie « ressource non trouvée » ?",
+   "options": {
+    "a": "200",
+    "b": "301",
+    "c": "404",
+    "d": "500"
+   },
+   "answer": "c",
+   "explanation": "404 Not Found ; 200 OK ; 301 Moved Permanently ; 500 Internal Server Error.",
+   "source": "RFC9110 §15.5.5"
+  },
+  {
+   "id": 1132,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Que signifie le code de statut HTTP 500 ?",
+   "options": {
+    "a": "Ressource non trouvée",
+    "b": "Accès interdit",
+    "c": "Redirection permanente",
+    "d": "Erreur interne du serveur"
+   },
+   "answer": "d",
+   "explanation": "500 Internal Server Error : le serveur a rencontré une condition inattendue.",
+   "source": "RFC9110 §15.6.1"
+  },
+  {
+   "id": 1133,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Laquelle de ces méthodes HTTP n'est PAS idempotente ?",
+   "options": {
+    "a": "GET",
+    "b": "PUT",
+    "c": "DELETE",
+    "d": "POST"
+   },
+   "answer": "d",
+   "explanation": "Répéter un PUT, un DELETE ou un GET a le même effet qu'une seule fois ; ce n'est pas garanti pour POST.",
+   "source": "RFC9110 §9.2.2"
+  },
+  {
+   "id": 1134,
+   "topic": "Web : HTML, CSS, JS",
+   "lang": "fr",
+   "question": "Dans une adresse https://, sur quel protocole HTTP s'appuie-t-il pour sécuriser la connexion ?",
+   "options": {
+    "a": "TLS",
+    "b": "FTP",
+    "c": "SSH",
+    "d": "UDP seul"
+   },
+   "answer": "a",
+   "explanation": "Le schéma https impose une connexion sécurisée par TLS (port 443 par défaut).",
+   "source": "RFC9110 §4.2.2"
+  },
+  {
+   "id": 1135,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quels sont les trois objectifs de la sécurité de l'information (triade CIA) ?",
+   "options": {
+    "a": "Chiffrement, identification, audit",
+    "b": "Confidentialité, intégrité, disponibilité",
+    "c": "Contrôle, inventaire, archivage",
+    "d": "Confiance, intégration, authentification"
+   },
+   "answer": "b",
+   "explanation": "Protéger l'information pour assurer sa confidentialité, son intégrité et sa disponibilité.",
+   "source": "NIST1 information security"
+  },
+  {
+   "id": 1136,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quel objectif vise surtout une attaque par déni de service (DoS) ?",
+   "options": {
+    "a": "La confidentialité",
+    "b": "L'intégrité",
+    "c": "La disponibilité",
+    "d": "La traçabilité"
+   },
+   "answer": "c",
+   "explanation": "Le DoS empêche les utilisateurs autorisés d'accéder aux ressources.",
+   "source": "NIST1 denial of service"
+  },
+  {
+   "id": 1137,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quel type d'algorithme est AES ?",
+   "options": {
+    "a": "Un chiffrement asymétrique",
+    "b": "Une fonction de hachage",
+    "c": "Un algorithme de compression",
+    "d": "Un chiffrement symétrique par blocs"
+   },
+   "answer": "d",
+   "explanation": "AES chiffre et déchiffre avec la même clé (128, 192 ou 256 bits).",
+   "source": "FIPS197"
+  },
+  {
+   "id": 1138,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quelle est la taille de bloc d'AES ?",
+   "options": {
+    "a": "128 bits",
+    "b": "64 bits",
+    "c": "256 bits",
+    "d": "Elle dépend de la clé"
+   },
+   "answer": "a",
+   "explanation": "Le bloc fait toujours 128 bits ; seule la clé varie (128, 192 ou 256 bits).",
+   "source": "FIPS197"
+  },
+  {
+   "id": 1139,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quelle est la taille de l'empreinte produite par SHA-256 ?",
+   "options": {
+    "a": "128 bits",
+    "b": "256 bits",
+    "c": "160 bits",
+    "d": "512 bits"
+   },
+   "answer": "b",
+   "explanation": "SHA-256 produit un condensé de 256 bits (SHA-1 : 160 bits).",
+   "source": "FIPS180"
+  },
+  {
+   "id": 1140,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "En chiffrement asymétrique, avec quelle clé chiffre-t-on un message confidentiel destiné à Salma ?",
+   "options": {
+    "a": "La clé privée de Salma",
+    "b": "Ma clé publique",
+    "c": "La clé publique de Salma",
+    "d": "Une clé secrète partagée par e-mail"
+   },
+   "answer": "c",
+   "explanation": "Tout le monde peut chiffrer avec la clé publique ; seule la clé privée de Salma peut déchiffrer.",
+   "source": "NIST1 public key cryptography"
+  },
+  {
+   "id": 1141,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quelle est la meilleure protection contre l'injection SQL ?",
+   "options": {
+    "a": "Cacher les messages d'erreur",
+    "b": "Passer en HTTPS",
+    "c": "Un mot de passe administrateur long",
+    "d": "Les requêtes paramétrées (préparées)"
+   },
+   "answer": "d",
+   "explanation": "Les requêtes paramétrées séparent les données du code SQL.",
+   "source": "OWASP21 Injection"
+  },
+  {
+   "id": 1142,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quel risque occupe la 1re place du Top 10 OWASP 2021 ?",
+   "options": {
+    "a": "L'injection",
+    "b": "Le contrôle d'accès défaillant (Broken Access Control)",
+    "c": "Le Cross-Site Scripting (XSS)",
+    "d": "Les composants obsolètes"
+   },
+   "answer": "b",
+   "explanation": "A01:2021 = Broken Access Control ; l'injection est descendue en 3e place (A03).",
+   "source": "OWASP21 Broken Access Control"
+  },
+  {
+   "id": 1143,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Que signifie le principe du moindre privilège ?",
+   "options": {
+    "a": "Chacun ne reçoit que les droits nécessaires à sa tâche",
+    "b": "Les administrateurs ont tous les droits",
+    "c": "Les droits sont retirés chaque soir",
+    "d": "Un seul compte pour toute l'équipe"
+   },
+   "answer": "a",
+   "explanation": "Chaque utilisateur ou processus n'a que les privilèges strictement nécessaires.",
+   "source": "NIST1 least privilege"
+  },
+  {
+   "id": 1144,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Que combine une authentification multifacteur ?",
+   "options": {
+    "a": "Deux mots de passe",
+    "b": "Un identifiant et un mot de passe",
+    "c": "Au moins deux facteurs différents (ce que je sais, possède, suis)",
+    "d": "Deux comptes différents"
+   },
+   "answer": "c",
+   "explanation": "Exemple : un mot de passe (savoir) + un code reçu sur le téléphone (possession).",
+   "source": "NIST1 multi-factor authentication"
+  },
+  {
+   "id": 1145,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Un e-mail qui imite une banque pour voler des identifiants est :",
+   "options": {
+    "a": "Un ver",
+    "b": "Du phishing (hameçonnage)",
+    "c": "Un déni de service",
+    "d": "Une sauvegarde"
+   },
+   "answer": "b",
+   "explanation": "Le phishing trompe la victime avec un faux message pour obtenir des informations sensibles.",
+   "source": "NIST1 phishing"
+  },
+  {
+   "id": 1146,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Au Maroc, quelle loi protège les personnes physiques à l'égard du traitement des données à caractère personnel ?",
+   "options": {
+    "a": "La loi 05-20",
+    "b": "La loi 53-05",
+    "c": "La loi 09-08",
+    "d": "La loi 31-08"
+   },
+   "answer": "c",
+   "explanation": "La loi 09-08 encadre le traitement des données personnelles ; la CNDP veille à son application.",
+   "source": "CNDP1"
+  },
+  {
+   "id": 1147,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Quelle autorité marocaine contrôle la protection des données à caractère personnel ?",
+   "options": {
+    "a": "La DGSSI",
+    "b": "L'ANRT",
+    "c": "La Cour des comptes",
+    "d": "La CNDP"
+   },
+   "answer": "d",
+   "explanation": "La Commission nationale de contrôle de la protection des données à caractère personnel (CNDP), créée par la loi 09-08.",
+   "source": "CNDP1"
+  },
+  {
+   "id": 1148,
+   "topic": "Sécurité informatique",
+   "lang": "fr",
+   "question": "Sur quoi porte la loi marocaine 05-20 ?",
+   "options": {
+    "a": "La cybersécurité",
+    "b": "Les données personnelles",
+    "c": "Le commerce électronique",
+    "d": "Les télécommunications"
+   },
+   "answer": "a",
+   "explanation": "La loi 05-20 est relative à la cybersécurité ; la DGSSI en publie le texte et les guides.",
+   "source": "DGSSI1"
+  },
+  {
+   "id": 1149,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Dans Scrum, qui est responsable de maximiser la valeur du produit ?",
+   "options": {
+    "a": "Le Scrum Master",
+    "b": "Le Product Owner",
+    "c": "Les Developers",
+    "d": "Le client"
+   },
+   "answer": "b",
+   "explanation": "Le Product Owner gère le Product Backlog et maximise la valeur du produit.",
+   "source": "SCRUM20"
+  },
+  {
+   "id": 1150,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle est la durée maximale d'un Sprint selon le Scrum Guide ?",
+   "options": {
+    "a": "Une semaine",
+    "b": "Deux semaines",
+    "c": "Trois mois",
+    "d": "Un mois"
+   },
+   "answer": "d",
+   "explanation": "Les Sprints ont une durée fixe d'un mois ou moins.",
+   "source": "SCRUM20"
+  },
+  {
+   "id": 1151,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Combien de temps dure le Daily Scrum ?",
+   "options": {
+    "a": "15 minutes",
+    "b": "30 minutes",
+    "c": "1 heure",
+    "d": "Pas de limite"
+   },
+   "answer": "a",
+   "explanation": "Le Daily Scrum est un événement de 15 minutes pour les Developers.",
+   "source": "SCRUM20"
+  },
+  {
+   "id": 1152,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quel diagramme UML montre les classes, leurs attributs, leurs opérations et leurs relations ?",
+   "options": {
+    "a": "Le diagramme de séquence",
+    "b": "Le diagramme de cas d'utilisation",
+    "c": "Le diagramme de classes",
+    "d": "Le diagramme d'activité"
+   },
+   "answer": "c",
+   "explanation": "C'est le diagramme de structure principal en conception orientée objet.",
+   "source": "UML25 §11"
+  },
+  {
+   "id": 1153,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quel diagramme UML montre les acteurs et les services rendus par le système ?",
+   "options": {
+    "a": "Le diagramme de cas d'utilisation",
+    "b": "Le diagramme de classes",
+    "c": "Le diagramme de déploiement",
+    "d": "Le diagramme d'états"
+   },
+   "answer": "a",
+   "explanation": "Le diagramme de cas d'utilisation décrit ce que le système fait pour ses acteurs.",
+   "source": "UML25 §18"
+  },
+  {
+   "id": 1154,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quel diagramme UML montre l'ordre chronologique des messages échangés entre objets ?",
+   "options": {
+    "a": "Le diagramme de classes",
+    "b": "Le diagramme de composants",
+    "c": "Le diagramme d'objets",
+    "d": "Le diagramme de séquence"
+   },
+   "answer": "d",
+   "explanation": "Le temps s'écoule de haut en bas le long des lignes de vie.",
+   "source": "UML25 §17"
+  },
+  {
+   "id": 1155,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "En UML, que représente un losange plein du côté du « tout » ?",
+   "options": {
+    "a": "Une agrégation simple",
+    "b": "Une composition",
+    "c": "Un héritage",
+    "d": "Une dépendance"
+   },
+   "answer": "b",
+   "explanation": "Losange plein = composition (les parties disparaissent avec le tout) ; losange vide = agrégation.",
+   "source": "UML25 §11.5"
+  },
+  {
+   "id": 1156,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "En UML, comment représente-t-on l'héritage (généralisation) ?",
+   "options": {
+    "a": "Un losange plein",
+    "b": "Une flèche en pointillés",
+    "c": "Une flèche terminée par un triangle vide",
+    "d": "Un trait simple sans flèche"
+   },
+   "answer": "c",
+   "explanation": "La flèche à triangle creux va de la sous-classe vers la superclasse.",
+   "source": "UML25 §9.9"
+  },
+  {
+   "id": 1157,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle commande Git copie un dépôt distant sur sa machine ?",
+   "options": {
+    "a": "git clone",
+    "b": "git init",
+    "c": "git pull",
+    "d": "git copy"
+   },
+   "answer": "a",
+   "explanation": "git clone crée une copie locale complète du dépôt ; git init crée un dépôt vide.",
+   "source": "GIT1 git-clone"
+  },
+  {
+   "id": 1158,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Que fait git add fichier ?",
+   "options": {
+    "a": "Il envoie le fichier au serveur",
+    "b": "Il crée une branche",
+    "c": "Il ajoute le fichier à l'index pour le prochain commit",
+    "d": "Il supprime le fichier"
+   },
+   "answer": "c",
+   "explanation": "git add place les changements dans l'index (zone de préparation) ; git commit les enregistre.",
+   "source": "GIT1 git-add"
+  },
+  {
+   "id": 1159,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle commande envoie les commits locaux vers le dépôt distant ?",
+   "options": {
+    "a": "git pull",
+    "b": "git fetch",
+    "c": "git commit",
+    "d": "git push"
+   },
+   "answer": "d",
+   "explanation": "git push met à jour le dépôt distant ; git fetch et git pull récupèrent.",
+   "source": "GIT1 git-push"
+  },
+  {
+   "id": 1160,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "git pull équivaut à :",
+   "options": {
+    "a": "git push puis git commit",
+    "b": "git fetch puis une fusion (merge ou rebase)",
+    "c": "git clone",
+    "d": "git add puis git commit"
+   },
+   "answer": "b",
+   "explanation": "git pull récupère les changements distants puis les intègre dans la branche courante.",
+   "source": "GIT1 git-pull"
+  },
+  {
+   "id": 1161,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle commande crée une nouvelle branche nommée dev ?",
+   "options": {
+    "a": "git new dev",
+    "b": "git branch dev",
+    "c": "git merge dev",
+    "d": "git commit dev"
+   },
+   "answer": "b",
+   "explanation": "git branch dev crée la branche ; git switch dev (ou git checkout dev) s'y place.",
+   "source": "GIT1 git-branch"
+  },
+  {
+   "id": 1162,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle commande Git montre les fichiers modifiés et ceux prêts pour le commit ?",
+   "options": {
+    "a": "git status",
+    "b": "git log",
+    "c": "git diff --stat",
+    "d": "git show"
+   },
+   "answer": "a",
+   "explanation": "git status montre l'état de l'arbre de travail et de l'index.",
+   "source": "GIT1 git-status"
+  },
+  {
+   "id": 1163,
+   "topic": "Génie logiciel & Git",
+   "lang": "fr",
+   "question": "Quelle commande Git affiche l'historique des commits ?",
+   "options": {
+    "a": "git status",
+    "b": "git history",
+    "c": "git log",
+    "d": "git branch"
+   },
+   "answer": "c",
+   "explanation": "git log liste les commits, du plus récent au plus ancien.",
+   "source": "GIT1 git-log"
+  },
+  {
+   "id": 1164,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Dans une formule Excel, que signifie $A$1 ?",
+   "options": {
+    "a": "Une référence relative",
+    "b": "Une cellule en devise",
+    "c": "Le nom de la feuille",
+    "d": "Une référence absolue : elle ne change pas quand on copie la formule"
+   },
+   "answer": "d",
+   "explanation": "Le $ fige la colonne et/ou la ligne ; $A$1 fige les deux.",
+   "source": "MSX3"
+  },
+  {
+   "id": 1165,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Dans la référence A$1, quelle partie reste fixe quand on copie la formule ?",
+   "options": {
+    "a": "La colonne A",
+    "b": "Les deux",
+    "c": "La ligne 1",
+    "d": "Aucune"
+   },
+   "answer": "c",
+   "explanation": "Référence mixte : le $ est devant 1, donc seule la ligne est figée.",
+   "source": "MSX3"
+  },
+  {
+   "id": 1166,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "On copie la formule =A1+B1 de la cellule C1 vers C2. Quelle formule obtient-on ?",
+   "options": {
+    "a": "=A1+B1",
+    "b": "=A2+B1",
+    "c": "#REF!",
+    "d": "=A2+B2"
+   },
+   "answer": "d",
+   "explanation": "Les références relatives se décalent avec la formule : une ligne plus bas.",
+   "source": "MSX3"
+  },
+  {
+   "id": 1167,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que fait la fonction RECHERCHEV ?",
+   "options": {
+    "a": "Elle cherche dans la 1re ligne d'une plage",
+    "b": "Elle cherche une valeur dans la 1re colonne d'une plage et renvoie une valeur de la même ligne",
+    "c": "Elle trie une colonne",
+    "d": "Elle compte les cellules vides"
+   },
+   "answer": "b",
+   "explanation": "RECHERCHEV (VLOOKUP) cherche verticalement ; RECHERCHEH cherche dans la première ligne.",
+   "source": "MSX2"
+  },
+  {
+   "id": 1168,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Quelle fonction compte les cellules qui répondent à un critère ?",
+   "options": {
+    "a": "NB.SI",
+    "b": "SOMME.SI",
+    "c": "NB",
+    "d": "NBVAL"
+   },
+   "answer": "a",
+   "explanation": "NB.SI(plage; critère) ; NB compte les nombres ; NBVAL les cellules non vides.",
+   "source": "MSX4"
+  },
+  {
+   "id": 1169,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "A1 contient 12. Que renvoie =SI(A1>=10;\"Admis\";\"Ajourné\") ?",
+   "options": {
+    "a": "Ajourné",
+    "b": "Admis",
+    "c": "VRAI",
+    "d": "12"
+   },
+   "answer": "b",
+   "explanation": "12 ≥ 10 : la condition est vraie, SI renvoie le 2e argument.",
+   "source": "MSX5"
+  },
+  {
+   "id": 1170,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "A1, A2 et A3 contiennent 2, 4 et 6. Que renvoie =SOMME(A1:A3) ?",
+   "options": {
+    "a": "12",
+    "b": "6",
+    "c": "3",
+    "d": "246"
+   },
+   "answer": "a",
+   "explanation": "SOMME additionne toutes les valeurs de la plage : 2 + 4 + 6 = 12.",
+   "source": "MSX6"
+  },
+  {
+   "id": 1171,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que renvoie =MOYENNE(4;8;12) ?",
+   "options": {
+    "a": "24",
+    "b": "12",
+    "c": "4",
+    "d": "8"
+   },
+   "answer": "d",
+   "explanation": "MOYENNE fait la somme puis divise par le nombre de valeurs : 24 / 3 = 8.",
+   "source": "MSX7"
+  },
+  {
+   "id": 1172,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que renvoie =MAX(3;9;5) ?",
+   "options": {
+    "a": "3",
+    "b": "5",
+    "c": "9",
+    "d": "17"
+   },
+   "answer": "c",
+   "explanation": "MAX renvoie la plus grande valeur ; MIN renvoie la plus petite.",
+   "source": "MSX8"
+  },
+  {
+   "id": 1173,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que renvoie =ARRONDI(3,14159;2) ?",
+   "options": {
+    "a": "3,1",
+    "b": "3",
+    "c": "3,15",
+    "d": "3,14"
+   },
+   "answer": "d",
+   "explanation": "Le 2e argument donne le nombre de décimales : 2 décimales → 3,14.",
+   "source": "MSX9"
+  },
+  {
+   "id": 1174,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que fait la fonction SOMME.SI ?",
+   "options": {
+    "a": "Elle compte les cellules non vides",
+    "b": "Elle teste si une somme est vraie",
+    "c": "Elle additionne les valeurs qui répondent à un critère",
+    "d": "Elle additionne toutes les feuilles du classeur"
+   },
+   "answer": "c",
+   "explanation": "SOMME.SI(plage; critère; [plage_somme]) : par exemple la somme des montants d'une seule ville.",
+   "source": "MSX10"
+  },
+  {
+   "id": 1175,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que compte la fonction NBVAL ?",
+   "options": {
+    "a": "Les cellules non vides",
+    "b": "Les cellules qui contiennent des nombres",
+    "c": "Les cellules vides",
+    "d": "Les valeurs différentes"
+   },
+   "answer": "a",
+   "explanation": "NBVAL compte les cellules non vides (texte, nombres, erreurs) ; NB ne compte que les nombres.",
+   "source": "MSX11"
+  },
+  {
+   "id": 1176,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Que renvoie =ET(VRAI;FAUX) ?",
+   "options": {
+    "a": "VRAI",
+    "b": "FAUX",
+    "c": "#VALEUR!",
+    "d": "0,5"
+   },
+   "answer": "b",
+   "explanation": "ET ne renvoie VRAI que si tous ses arguments sont vrais ; OU renvoie VRAI si au moins un l'est.",
+   "source": "MSX12"
+  },
+  {
+   "id": 1177,
+   "topic": "Bureautique (Excel)",
+   "lang": "fr",
+   "question": "Combien de cellules contient la plage A1:B3 ?",
+   "options": {
+    "a": "3",
+    "b": "6",
+    "c": "4",
+    "d": "5"
+   },
+   "answer": "b",
+   "explanation": "2 colonnes (A et B) × 3 lignes (1 à 3) = 6 cellules. Exemple : =SOMME(A1:B3) les additionne toutes.",
+   "source": "MSX6"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تمرّن على مباريات الوظيفة العمومية | ecommaroc101</title>
+  <meta name="description" content="أسئلة QCM مبنية على النصوص الرسمية لمباريات التوظيف في المغرب: وضع الامتحان ووضع التعلّم.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="skin.css">
+</head>
+<body data-page="quiz">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">📘</span><span>ecommaroc<b>101</b></span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="index.html#library">المجالات</a></li>
+        <li><a href="specialties.html">التخصصات</a></li>
+        <li><a href="quiz.html" aria-current="page">بنك الأسئلة</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn small" href="index.html#library">كل المجالات</a></div>
+    </div>
+  </nav>
+  <p class="disclaimer" role="note">⚖️ قرار فتح كل مباراة هو الكلمة الأخيرة: قراه مزيان قبل ما تدوز، حيت الشروط والمعاملات تقدر تختلف من مباراة لأخرى.</p>
+
+  <main id="app" class="quiz-main" aria-live="polite">
+    <p class="loading">كنحمّلو الأسئلة…</p>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>الأسئلة مكتوبة من النصوص الرسمية المنشورة فـ bdj.mmsp.gov.ma (والمعلوميات من المراجع التقنية الرسمية: RFC، معايير، توثيق)، وكل جواب فيه المصدر ديالو.</p>
+      <p>© ecommaroc101</p>
+    </div>
+  </footer>
+
+  <template id="tpl-home">
+    <section class="panel intro">
+      <h2>ختار المحور وعدد الأسئلة، ومن بعد النمط</h2>
+      <p class="muted"><span data-count></span> سؤال من بنك الأسئلة، كلها مبنية على القوانين الرسمية.</p>
+    </section>
+
+    <section class="panel options-panel">
+      <h3>المحور</h3>
+      <div class="chips" data-topics></div>
+      <h3>عدد الأسئلة</h3>
+      <div class="chips" data-counts></div>
+    </section>
+    <section class="modes">
+      <button class="mode" data-mode="learn" type="button">
+        <span class="mode-icon" aria-hidden="true">📘</span>
+        <span class="mode-title">وضع التعلّم</span>
+        <span class="mode-desc">كتجاوب وكتعرف دغيا واش صح ولا غلط، مع شرح قصير والمصدر الرسمي.</span>
+      </button>
+      <button class="mode" data-mode="test" type="button">
+        <span class="mode-icon" aria-hidden="true">⏱️</span>
+        <span class="mode-title">وضع الامتحان</span>
+        <span class="mode-desc">بالوقت، بالنقطة، والتصحيح كيبان غير فالأخير بحال المباراة.</span>
+      </button>
+    </section>
+
+  </template>
+
+  <template id="tpl-quiz">
+    <section class="quiz">
+      <div class="quiz-head">
+        <span class="badge" data-mode-label></span>
+        <span class="progress-text" data-progress-text></span>
+        <span class="timer" data-timer hidden></span>
+      </div>
+      <div class="bar"><div class="bar-fill" data-bar></div></div>
+
+      <article class="panel question-card">
+        <span class="topic" data-topic></span>
+        <h2 class="question" data-question></h2>
+        <div class="answers" data-answers role="radiogroup"></div>
+        <div class="feedback" data-feedback hidden></div>
+      </article>
+
+      <div class="actions">
+        <button class="btn ghost" data-quit type="button">رجوع للبداية</button>
+        <button class="btn primary" data-next type="button" disabled>السؤال الموالي</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="tpl-results">
+    <section class="panel score-card">
+      <p class="muted" data-mode-label></p>
+      <div class="score" data-score></div>
+      <p class="score-sub" data-score-sub></p>
+      <p class="score-msg" data-score-msg></p>
+      <div class="actions center">
+        <button class="btn primary" data-retry type="button">عاود</button>
+        <button class="btn" data-retry-wrong type="button">راجع غير الغلطات</button>
+        <button class="btn ghost" data-home type="button">البداية</button>
+      </div>
+    </section>
+    <h2 class="review-title">التصحيح</h2>
+    <ol class="review" data-review></ol>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

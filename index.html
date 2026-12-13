@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مباريات الوظيفة العمومية: QCM، امتحانات ووثائق | ecommaroc101</title>
+  <meta name="description" content="تمرّن على مباريات التوظيف في المغرب: أسئلة QCM مبنية على النصوص الرسمية، امتحانات بالوقت، ووثائق المراجعة لكل مجال.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="skin.css">
+</head>
+<body data-page="home">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="logo-mark">📘</span><span>ecommaroc<b>101</b></span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+        <li><a href="#library" data-jump="domains">المجالات</a></li>
+        <li><a href="#library" data-jump="tests">الامتحانات</a></li>
+        <li><a href="#library" data-jump="docs">الوثائق</a></li>
+        <li><a href="#jobs">المهن</a></li>
+        <li><a href="specialties.html">التخصصات</a></li>
+      </ul>
+      <div class="nav-cta"><a class="btn primary small" href="#library" data-jump="domains">ابدا التمرين</a></div>
+    </div>
+  </nav>
+  <p class="disclaimer" role="note">⚖️ قرار فتح كل مباراة هو الكلمة الأخيرة: قراه مزيان قبل ما تدوز، حيت الشروط والمعاملات تقدر تختلف من مباراة لأخرى.</p>
+
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow"><i class="eyebrow-dot" aria-hidden="true"></i>مباريات الوظيفة العمومية فالمغرب</span>
+        <h1>تمرّن على مباراة <span class="hl">المهنة اللي بغيتي</span></h1>
+        <p class="lead">أستاذ، ممرض، شرطي، ديوانة، كاتب الضبط… عرف شنو الشهادة اللي خاصاك، وتمرّن بأسئلة QCM مكتوبة من النصوص الرسمية وامتحانات بالوقت بحال المباراة.</p>
+        <form class="search" data-search role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input type="search" name="q" placeholder="شنو بغيتي تراجع؟ مثلا: لائحة الانتظار" aria-label="قلّب فالمواضيع">
+          <button class="btn primary small" type="submit">قلّب</button>
+        </form>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#library" data-jump="domains">ابدا التمرين</a>
+          <a class="btn" href="#jobs">اختار المهنة ديالك</a>
+        </div>
+        <ul class="stats" data-stats></ul>
+      </div>
+
+      <div class="job-wall" data-wall aria-hidden="true">
+        <span class="wall-chip c1">✅ 16 / 20</span>
+        <span class="wall-chip c2">📜 من النص الرسمي</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="wrap">
+    <div class="sources">
+      <span class="sources-legend">المصادر الرسمية ديالنا</span>
+      <button class="arrow" type="button" data-scroll="1" aria-label="اللي من بعد">‹</button>
+      <div class="sources-track" data-sources></div>
+      <button class="arrow" type="button" data-scroll="-1" aria-label="اللي قبل">›</button>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="jobs">
+    <div class="sec-head">
+      <h2 class="sec-title">اختار <span class="hl">المهنة</span> ديالك</h2>
+      <a class="btn small" href="specialties.html">كل المناصب ←</a>
+    </div>
+    <p class="sec-lead">كل قطاع والمناصب ديالو، والشهادة المطلوبة لكل مباراة.</p>
+    <div class="jobs-grid" data-jobs><p class="empty">كنحمّلو…</p></div>
+  </section>
+
+  <section class="sec wrap" id="library">
+    <div class="sec-head">
+      <h2 class="sec-title">مكتبة <span class="hl">المباريات</span></h2>
+      <div class="pills" role="tablist" data-tabs>
+        <button class="pill" role="tab" data-tab="domains" aria-selected="true">المجالات</button>
+        <button class="pill" role="tab" data-tab="tests" aria-selected="false">الامتحانات</button>
+        <button class="pill" role="tab" data-tab="docs" aria-selected="false">الوثائق</button>
+      </div>
+    </div>
+    <p class="search-note" data-search-note hidden></p>
+    <div class="grid" data-grid><p class="empty">كنحمّلو…</p></div>
+  </section>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <p>الأسئلة مكتوبة من النصوص الرسمية المنشورة فـ bdj.mmsp.gov.ma، وكل جواب فيه المصدر ديالو.</p>
+        <p>قرار فتح كل مباراة هو المرجع النهائي.</p>
+      </div>
+      <p>© ecommaroc101</p>
+    </div>
+  </footer>
+
+  <script src="avatars.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
