@@ -45,7 +45,10 @@ h1, .sec-title, .job-body h3, .card-title { text-transform: uppercase; font-weig
 
 /* nav */
 .nav { border-bottom: 1px solid var(--line); background: rgba(0, 0, 0, .6); backdrop-filter: blur(12px); position: sticky; top: 0; }
-.logo-mark { background: var(--accent); box-shadow: none; border-radius: 10px; }
+.logo-mark { width: auto; height: auto; background: none; box-shadow: none; border-radius: 0; }
+.logo-mark img { display: block; width: auto; height: 48px; }
+@media (max-width: 600px) { .logo-mark img { height: 34px; } .logo { gap: 6px; font-size: 17px; } }
+@media (max-width: 380px) { .logo-mark img { height: 30px; } }
 .logo b { color: var(--accent); }
 .nav-links a { font-weight: 500; color: rgba(255, 255, 255, .6); }
 
