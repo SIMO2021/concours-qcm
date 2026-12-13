@@ -434,7 +434,7 @@
 
   /* ---------- load ---------- */
   // optional banks added to questions.json (a missing file is skipped)
-  var EXTRA_BANKS = ["questions-it.json", "questions-police.json", "questions-health.json", "questions-justice.json", "questions-communes.json"];
+  var EXTRA_BANKS = ["questions-it.json", "questions-police.json", "questions-health.json", "questions-justice.json", "questions-communes.json", "questions-fp.json"];
   Promise.all([
     fetch("domains.json", { cache: "no-store" }).then(function (r) { return r.json(); }),
     fetch("questions.json", { cache: "no-store" }).then(function (r) { return r.json(); }),

@@ -1,4 +1,4 @@
-/* Original flat icons for the Informatique, Police, Health, Justice and Communes (loi 113.14) topics (64x64, drawn here, no logos).
+/* Original flat icons for the Informatique, Police, Health, Justice, Communes (loi 113.14) and Fonction publique (EAP) topics (64x64, drawn here, no logos).
    window.topicIcon(topic) returns an <svg> string, or "" when the topic has no icon. */
 (function () {
   "use strict";
@@ -239,7 +239,43 @@
       '<path d="M24 34 h6" stroke="#3a2f8a" stroke-width="3" stroke-linecap="round"/>' +
       '<g fill="#e9e5ff"><rect x="12" y="29" width="3" height="4"/><rect x="17" y="29" width="3" height="4"/><rect x="34" y="23" width="3" height="4"/><rect x="39" y="23" width="3" height="4"/></g>' +
       '<circle cx="44" cy="40" r="9" fill="#ffffff" fill-opacity="0.55" stroke="#2b2350" stroke-width="3.2"/>' +
-      '<path d="M50.5 46.5 l6 6" stroke="#2b2350" stroke-width="4" stroke-linecap="round"/>'
+      '<path d="M50.5 46.5 l6 6" stroke="#2b2350" stroke-width="4" stroke-linecap="round"/>',
+
+    /* --- Fonction publique / examen d'aptitude professionnelle topics --- */
+    "صفة الموظف وحقوقه وواجباته":
+      '<rect x="10" y="14" width="44" height="36" rx="5" fill="#7c5cff"/><rect x="10" y="14" width="44" height="9" rx="4" fill="#4b32c3"/>' +
+      '<rect x="27" y="9" width="10" height="9" rx="2" fill="#2b2350"/>' +
+      '<circle cx="23" cy="33" r="5.5" fill="#f2d4b6"/><path d="M14 46 q9-10 18 0z" fill="#ffd24d"/>' +
+      '<g fill="#e9e5ff"><rect x="35" y="29" width="14" height="3" rx="1.5"/><rect x="35" y="35" width="11" height="3" rx="1.5"/><rect x="35" y="41" width="13" height="3" rx="1.5"/></g>',
+    "النقط والترقية والوضعيات":
+      '<path d="M8 52 h14 v-10 h12 v-10 h12 v-10 h10 v30z" fill="#7c5cff"/><path d="M8 52 h48" stroke="#2b2350" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M14 38 L40 14" stroke="#ffb020" stroke-width="4" stroke-linecap="round"/><path d="M30 13 h11 v11" fill="none" stroke="#ffb020" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<circle cx="50" cy="16" r="5" fill="#ffd24d" stroke="#2b2350" stroke-width="2"/>',
+    "رخص الموظف":
+      '<rect x="10" y="22" width="44" height="30" rx="5" fill="#7c5cff"/><path d="M24 22 v-6 a3 3 0 0 1 3-3 h10 a3 3 0 0 1 3 3 v6" fill="none" stroke="#2b2350" stroke-width="3.5"/>' +
+      '<rect x="10" y="33" width="44" height="5" fill="#4b32c3"/><rect x="28" y="31" width="8" height="9" rx="2" fill="#ffd24d"/>' +
+      '<circle cx="50" cy="14" r="6" fill="#ffb020"/><g stroke="#ffb020" stroke-width="2" stroke-linecap="round"><path d="M50 4 v2"/><path d="M58 14 h2"/><path d="M56 7 l1.5-1.5"/></g>',
+    "التأديب والخروج من العمل":
+      '<rect x="12" y="10" width="32" height="42" rx="4" fill="#e9e5ff" stroke="#4b32c3" stroke-width="3"/>' +
+      '<g fill="#9b8cff"><rect x="18" y="18" width="20" height="3" rx="1.5"/><rect x="18" y="25" width="16" height="3" rx="1.5"/><rect x="18" y="32" width="18" height="3" rx="1.5"/></g>' +
+      '<path d="M44 28 L58 52 H30z" fill="#ff5a5a" stroke="#2b2350" stroke-width="2.5" stroke-linejoin="round"/>' +
+      '<path d="M44 36 v8" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/><circle cx="44" cy="48" r="2" fill="#ffffff"/>',
+    "التكوين المستمر":
+      '<path d="M8 40 q12-6 24 0 q12-6 24 0 v12 q-12-6-24 0 q-12-6-24 0z" fill="#9b8cff"/><path d="M32 40 v12" stroke="#4b32c3" stroke-width="2.5"/>' +
+      '<path d="M32 10 L56 20 L32 30 L8 20z" fill="#2b2350"/><path d="M18 24 v8 q14 7 28 0 v-8" fill="#4b32c3"/>' +
+      '<path d="M54 21 v11" stroke="#ffd24d" stroke-width="2.5" stroke-linecap="round"/><circle cx="54" cy="34" r="3" fill="#ffd24d"/>',
+    "برنامج عمل الجماعة":
+      '<rect x="12" y="12" width="40" height="44" rx="5" fill="#7c5cff"/><rect x="24" y="8" width="16" height="9" rx="3" fill="#2b2350"/>' +
+      '<rect x="17" y="20" width="30" height="31" rx="3" fill="#ffffff"/>' +
+      '<g stroke="#2fb67a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 27 l2.5 2.5 4.5-5"/><path d="M20 37 l2.5 2.5 4.5-5"/></g>' +
+      '<g fill="#9b8cff"><rect x="30" y="25" width="13" height="3" rx="1.5"/><rect x="30" y="35" width="10" height="3" rx="1.5"/></g>' +
+      '<g fill="#ffb020"><rect x="21" y="45" width="4" height="4"/><rect x="27" y="42" width="4" height="7"/><rect x="33" y="44" width="4" height="5"/><rect x="39" y="40" width="4" height="9"/></g>',
+    "تبسيط المساطر والإدارة الرقمية":
+      '<rect x="18" y="6" width="28" height="52" rx="6" fill="#2b2350"/><rect x="21" y="12" width="22" height="38" rx="2" fill="#e9e5ff"/>' +
+      '<circle cx="32" cy="54" r="2" fill="#9b8cff"/>' +
+      '<g fill="#9b8cff"><rect x="24" y="16" width="16" height="4" rx="2"/><rect x="24" y="23" width="12" height="4" rx="2"/></g>' +
+      '<circle cx="32" cy="39" r="7" fill="#2fb67a"/><path d="M28.5 39 l2.5 2.5 4.5-5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<path d="M6 30 h9 M11 26 l4 4 -4 4" fill="none" stroke="#ffb020" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'
   };
 
   window.topicIcon = function (topic) {

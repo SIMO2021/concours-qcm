@@ -291,7 +291,7 @@
   }
   var params = new URLSearchParams(location.search);
   // optional banks added to questions.json (a missing file is skipped)
-  var EXTRA_BANKS = ["questions-it.json", "questions-police.json", "questions-health.json", "questions-justice.json", "questions-communes.json"];
+  var EXTRA_BANKS = ["questions-it.json", "questions-police.json", "questions-health.json", "questions-justice.json", "questions-communes.json", "questions-fp.json"];
   Promise.all([getJson("questions.json"), params.get("d") ? getJson("domains.json") : null,
     Promise.all(EXTRA_BANKS.map(function (f) { return getJson(f).catch(function () { return { questions: [], sources: {} }; }); }))])
     .then(function (res) {
